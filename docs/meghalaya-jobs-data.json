@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T00:57:08.364Z",
-  "generatedAtLabel": "29 November 2026 at 06:27 am",
+  "generatedAt": "2026-11-29T08:16:50.964Z",
+  "generatedAtLabel": "29 November 2026 at 01:46 pm",
   "siteName": "Meghalaya Jobs 2026",
   "latestJobsUrl": "https://www.meghalayajobs.in",
   "publicBaseUrl": "https://meghalayajobs.github.io/meghalaya-jobs",
@@ -755,7 +755,7 @@
         "publishedLabel": "10 Nov 2026",
         "sortValue": 1794268800000,
         "score": 7,
-        "context": "le-main-frame-row-item views-row views-row-2 views-row-odd views-row-first item-list-slider\"> Advertisement for various posts 11/11/2026 10/11/2026 NOTIFICATION: Shortlisted candidates for the Written Examination, Skill Test (Practical) and Personal"
+        "context": "le-main-frame-row-item views-row views-row-2 views-row-odd views-row-first item-list-slider\"> Advertisement for various posts 11/11/2026 10/11/2026 NOTIFICATION: Personal Interview for absorption of staff to the post of Accounts Officer at SMMU <sp"
       },
       {
         "department": "NEIGRIHMS",
@@ -1719,6 +1719,11 @@
   "latestPostsError": null,
   "latestPostsFeedUrl": "https://www.meghalayajobs.in/feeds/posts/default?alt=json&orderby=published&max-results=40",
   "failedSources": [
+    {
+      "department": "East Khasi Hills",
+      "url": "https://eastkhasihills.gov.in/notice_category/recruitment/",
+      "reason": "fetch failed"
+    },
     {
       "department": "West Khasi Hills",
       "url": "https://westkhasihills.gov.in/notice_category/recruitment/",
