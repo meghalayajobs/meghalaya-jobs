@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T08:09:57.561Z",
-  "generatedAtLabel": "01 December 2026 at 01:39 pm",
+  "generatedAt": "2026-12-02T06:21:28.915Z",
+  "generatedAtLabel": "02 December 2026 at 11:51 am",
   "siteName": "Meghalaya Jobs 2026",
   "latestJobsUrl": "https://www.meghalayajobs.in",
   "publicBaseUrl": "https://meghalayajobs.github.io/meghalaya-jobs",
@@ -12,13 +12,37 @@
   },
   "latestPostCount": 18,
   "displayCounts": {
-    "recruitment": 6,
-    "result": 24,
+    "recruitment": 4,
+    "result": 20,
     "admit_card": 0
   },
   "sourceCount": 22,
   "grouped": {
     "recruitment": [
+      {
+        "department": "NEIGRIHMS Result",
+        "sourceUrl": "https://neigrihms.gov.in/adsresults.html",
+        "url": "https://neigrihms.gov.in/Latest%20News/Other/2026/Selection%20of%20Candidate%20for%20the%20posts%20of%20Multi-Tasking%20Staff%20on%20contractual%20basis%20in%20the%20State%20Level%20VRDL.pdf",
+        "title": "Selection of Candidate for the posts of Multi-Tasking Staff on contractual basis in the State Level VRDL",
+        "category": "recruitment",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "publishedLabel": "01 Dec 2026",
+        "sortValue": 1796083200000,
+        "score": 40,
+        "context": "01.12.2026"
+      },
+      {
+        "department": "NEIGRIHMS Result",
+        "sourceUrl": "https://neigrihms.gov.in/adsresults.html",
+        "url": "https://neigrihms.gov.in/Latest%20News/Other/2026/Selection%20of%20Candidate%20for%20the%20posts%20of%20Research%20Scientist-I%20Medical%20on%20contractual%20basis%20in%20the%20State%20Level%20VRDL.pdf",
+        "title": "Selection of Candidate for the posts of Research Scientist-I Medical on contractual basis in the State Level VRDL",
+        "category": "recruitment",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "publishedLabel": "01 Dec 2026",
+        "sortValue": 1796083200000,
+        "score": 40,
+        "context": "01.12.2026"
+      },
       {
         "department": "MPSC",
         "sourceUrl": "https://mpsc.meghalaya.gov.in/advertisements.html",
@@ -34,14 +58,14 @@
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52393",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52393",
         "title": "Advertisement for Grade IV Posts (Peon, Cleaner, Sweeper & Chowkidar) at Meghalaya Administrative Training Institute (MATI), Mawdiangdiang, Shillong",
         "category": "recruitment",
         "publishedAt": "2026-11-24T00:00:00.000Z",
         "publishedLabel": "24 Nov 2026",
         "sortValue": 1795478400000,
         "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 25th November, 2026 Date: 25 Nov 2026 Date: 24 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 21st November, 2026 <span class=\"views-label views-label-field-d"
+        "context": "pan> Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 25th November, 2026 Date: 25 Nov 2026 Date: 24 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 21st November, 2026 <span class=\"views-label views-lab"
       },
       {
         "department": "NEIGRIHMS",
@@ -94,14 +118,14 @@
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52365",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52365",
         "title": "Rolling Advertisement for the posts of Assistant Professor, Senior Resident, Tutor/Demonstrator in various disciplines for the Shillong Medical College",
         "category": "recruitment",
         "publishedAt": "2026-11-16T00:00:00.000Z",
         "publishedLabel": "16 Nov 2026",
         "sortValue": 1794787200000,
         "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 18th November, 2026 Date: 18 Nov 2026 Date: 16 Nov 2026 Admit Cards for Physical Efficiency Test (PET) to be conducted in Tura and Shillong for Assistant Superintendent, Male Warder, Female Warder and Naiks <div class=\"views-field views-field-fiel"
+        "context": "pan> Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 18th November, 2026 Date: 18 Nov 2026 Date: 16 Nov 2026 Admit Cards for Physical Efficiency Test (PET) to be conducted in Tura and Shillong for Assistant Superintendent, Male Warder, Female Warder and Naiks <div class=\"views-field views-"
       },
       {
         "department": "MPSC",
@@ -162,18 +186,6 @@
         "sortValue": 1794182400000,
         "score": 7,
         "context": "FICATION: Shortlisted candidates for the Written Examination, Skill Test (Practical) and Personal Interview for the Post of District Functional Specialist - Information Technology (DFS-IT) 09/11/2026 09/11/2026 NOTIFICATION : Shortlisted candidates for the Presentation and Personal Interview for th"
-      },
-      {
-        "department": "NEIGRIHMS",
-        "sourceUrl": "https://neigrihms.gov.in/adsnotification.html",
-        "url": "https://neigrihms.gov.in/Latest%20News/estt-2/2026/Addendum%20and%20Extension%20of%20last%20date%20for%20submission%20of%20application%20for%20SRD%20posts%20advertisement%20dated%2006.11.2026.pdf",
-        "title": "Addendum and Extension of last date for submission of application for SRD posts advertisement dated 06.11.2026",
-        "category": "recruitment",
-        "publishedAt": "2026-11-06T00:00:00.000Z",
-        "publishedLabel": "06 Nov 2026",
-        "sortValue": 1793923200000,
-        "score": 40,
-        "context": "23-11-2026"
       },
       {
         "department": "North Garo Hills",
@@ -294,18 +306,6 @@
         "sortValue": 1782345600000,
         "score": 12,
         "context": "s Of Laptops During Academic Year 2026 Jul 08 2026 [NEW] Quotations for fabrication, printing, supply, and installation of approved branding creatives and graphics in ITI Shillong, Polytechnic Shillong and ITI Tura for the Data and AI Labs Jul 01 2026 [NEW] Jun 25 2026 [NEW] Syllabus for the Online Recruitment Test for the 3 (three) contractual posts each of AI Trainer & Lab Assistant in ITI Rynjah, Shillong, Shillong Polytechnic and ITI Tura Jun 24 2026 [NEW] <a href=\"pdf/eligible candidates to appear for the Online Rec"
-      },
-      {
-        "department": "MPSC",
-        "sourceUrl": "https://mpsc.meghalaya.gov.in/advertisements.html",
-        "url": "https://mpsc.meghalaya.gov.in/notify/Notice24June2026a.pdf",
-        "title": "No.MPSC/ADVT/2025-2026/113",
-        "category": "recruitment",
-        "publishedAt": "2026-06-24T00:00:00.000Z",
-        "publishedLabel": "24 Jun 2026",
-        "sortValue": 1782259200000,
-        "score": 40,
-        "context": "Addendum Cum Public Notice In continuation to this Office Advertisement No. 03/2026, Dated 25th May, 2026 and consequent upon receipt of Letter No. SYA.40/2026/15, Dated 19.06.2026 from the Under Secretary to the Government of Meghalaya, Sports and Youth Affairs Department for recruitment to the post of Junior Football Coach under the Directorate of Sports and Youth Affairs Department appearing at Post Code No. 02, Column No. 4 - \"Educational Qualifications\" of the above mentioned post, it is hereby notified that as per Ministry of Youth Affairs & Sports, Govt. of India vide L.No. F.22-4/2020-SP-II dtd 15.09.2020, an Additional Eligibility Criteria to the post has been included and may be read as 24-06-2026 -"
       }
     ],
     "admit_card": [],
@@ -313,74 +313,74 @@
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52422",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52422",
         "title": "Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 28th November, 2026",
         "category": "result",
         "publishedAt": "2026-11-28T00:00:00.000Z",
         "publishedLabel": "28 Nov 2026",
         "sortValue": 1795824000000,
         "score": 7,
-        "context": "Office Wise Search Date: 28 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 27th November, 2026 <span class=\"views-label views-label-field-d"
+        "context": "e Search Date: 28 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 27th November, 2026 <span class=\"views-label views-lab"
       },
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52409",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52409",
         "title": "Declaration of the Results for the post of Staff Nurse on contractual basis in West Jaintia Hills District, Jowai",
         "category": "result",
         "publishedAt": "2026-11-27T00:00:00.000Z",
         "publishedLabel": "27 Nov 2026",
         "sortValue": 1795737600000,
         "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 27th November, 2026 Date: 27 Nov 2026 Date: 27 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 26th November, 2026 <span class=\"views-label views-label-field-d"
+        "context": "pan> Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 27th November, 2026 Date: 27 Nov 2026 Date: 27 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 26th November, 2026 <span class=\"views-label views-lab"
       },
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52421",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52421",
         "title": "Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 27th November, 2026",
         "category": "result",
         "publishedAt": "2026-11-27T00:00:00.000Z",
         "publishedLabel": "27 Nov 2026",
         "sortValue": 1795737600000,
         "score": 7,
-        "context": "s=\"item-list\"> Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 28th November, 2026 Date: 28 Nov 2026 Date: 27 Nov 2026 Declaration of the Results for the post of Staff Nurse on contractual basis in West Jaintia Hills District, Jowai <span class=\"views-labe"
+        "context": "st\"> Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 28th November, 2026 Date: 28 Nov 2026 Date: 27 Nov 2026 Declaration of the Results for the post of Staff Nurse on contractual basis in West Jaintia Hills District, Jowai <span class=\""
       },
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52420",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52420",
         "title": "Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 26th November, 2026",
         "category": "result",
         "publishedAt": "2026-11-26T00:00:00.000Z",
         "publishedLabel": "26 Nov 2026",
         "sortValue": 1795651200000,
         "score": 7,
-        "context": "/li> Declaration of the Results for the post of Staff Nurse on contractual basis in West Jaintia Hills District, Jowai Date: 27 Nov 2026 Date: 26 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 25th November, 2026 <span class=\"views-label views-label-field-d"
+        "context": "Declaration of the Results for the post of Staff Nurse on contractual basis in West Jaintia Hills District, Jowai Date: 27 Nov 2026 Date: 26 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 25th November, 2026 <span class=\"views-label views-lab"
       },
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52419",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52419",
         "title": "Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 25th November, 2026",
         "category": "result",
         "publishedAt": "2026-11-25T00:00:00.000Z",
         "publishedLabel": "25 Nov 2026",
         "sortValue": 1795564800000,
         "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 26th November, 2026 Date: 26 Nov 2026 Date: 25 Nov 2026 Advertisement for Grade IV Posts (Peon, Cleaner, Sweeper & Chowkidar) at Meghalaya Administrative Training Institute (MATI), Mawdiangdiang, Shillong <div class=\"views-field views-field-fi"
+        "context": "pan> Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 26th November, 2026 Date: 26 Nov 2026 Date: 25 Nov 2026 Advertisement for Grade IV Posts (Peon, Cleaner, Sweeper & Chowkidar) at Meghalaya Administrative Training Institute (MATI), Mawdiangdiang, Shillong <div class=\"views-field view"
       },
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52418",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52418",
         "title": "Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 21st November, 2026",
         "category": "result",
         "publishedAt": "2026-11-21T00:00:00.000Z",
         "publishedLabel": "21 Nov 2026",
         "sortValue": 1795219200000,
         "score": 7,
-        "context": "ield views-field-title\"> Advertisement for Grade IV Posts (Peon, Cleaner, Sweeper & Chowkidar) at Meghalaya Administrative Training Institute (MATI), Mawdiangdiang, Shillong Date: 24 Nov 2026 Date: 21 Nov 2026 Notice - List of Selected Candidates for the Walk-in-Interview to the post of Radiotherapy Technician on contractual basis under DAE Cancer Wing (Radiotherapy Services Phase-II) Civil Hospital, Shillong </"
+        "context": "-field-title\"> Advertisement for Grade IV Posts (Peon, Cleaner, Sweeper & Chowkidar) at Meghalaya Administrative Training Institute (MATI), Mawdiangdiang, Shillong Date: 24 Nov 2026 Date: 21 Nov 2026 Notice - List of Selected Candidates for the Walk-in-Interview to the post of Radiotherapy Technician on contractual basis under DAE Cancer Wing (Radiotherapy Services Phase-II) Civil Hospital, Shil"
       },
       {
         "department": "West Garo Hills",
@@ -409,26 +409,26 @@
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52366",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52366",
         "title": "Notice - List of Selected Candidates for the Walk-in-Interview to the post of Radiotherapy Technician on contractual basis under DAE Cancer Wing (Radiotherapy Services Phase-II) Civil Hospital, Shillong",
         "category": "result",
         "publishedAt": "2026-11-20T00:00:00.000Z",
         "publishedLabel": "20 Nov 2026",
         "sortValue": 1795132800000,
         "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 21st November, 2026 Date: 21 Nov 2026 Date: 20 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 20th November, 2026 <span class=\"views-label views-label-field-d"
+        "context": "pan> Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 21st November, 2026 Date: 21 Nov 2026 Date: 20 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 20th November, 2026 <span class=\"views-label views-lab"
       },
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52417",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52417",
         "title": "Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 20th November, 2026",
         "category": "result",
         "publishedAt": "2026-11-20T00:00:00.000Z",
         "publishedLabel": "20 Nov 2026",
         "sortValue": 1795132800000,
         "score": 7,
-        "context": "\"> Notice - List of Selected Candidates for the Walk-in-Interview to the post of Radiotherapy Technician on contractual basis under DAE Cancer Wing (Radiotherapy Services Phase-II) Civil Hospital, Shillong Date: 20 Nov 2026 Date: 20 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 19th November, 2026 <span class=\"views-label views-label-field-d"
+        "context": "\"/index.php/recruitment/content/52366\">Notice - List of Selected Candidates for the Walk-in-Interview to the post of Radiotherapy Technician on contractual basis under DAE Cancer Wing (Radiotherapy Services Phase-II) Civil Hospital, Shillong Date: 20 Nov 2026 Date: 20 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 19th November, 2026 <span class=\"views-label views-lab"
       },
       {
         "department": "MPSC notice",
@@ -457,14 +457,14 @@
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52416",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52416",
         "title": "Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 19th November, 2026",
         "category": "result",
         "publishedAt": "2026-11-19T00:00:00.000Z",
         "publishedLabel": "19 Nov 2026",
         "sortValue": 1795046400000,
         "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 20th November, 2026 Date: 20 Nov 2026 Date: 19 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 18th November, 2026 <span class=\"views-label views-label-field-d"
+        "context": "pan> Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 20th November, 2026 Date: 20 Nov 2026 Date: 19 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 18th November, 2026 <span class=\"views-label views-lab"
       },
       {
         "department": "NEIGRIHMS Result",
@@ -529,14 +529,14 @@
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52415",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52415",
         "title": "Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 18th November, 2026",
         "category": "result",
         "publishedAt": "2026-11-18T00:00:00.000Z",
         "publishedLabel": "18 Nov 2026",
         "sortValue": 1794960000000,
         "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 19th November, 2026 Date: 19 Nov 2026 Date: 18 Nov 2026 Rolling Advertisement for the posts of Assistant Professor, Senior Resident, Tutor/Demonstrator in various disciplines for the Shillong Medical College <div class=\"views-field views-field-fie"
+        "context": "pan> Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 19th November, 2026 Date: 19 Nov 2026 Date: 18 Nov 2026 Rolling Advertisement for the posts of Assistant Professor, Senior Resident, Tutor/Demonstrator in various disciplines for the Shillong Medical College <div class=\"views-field views"
       },
       {
         "department": "Meghalaya Police",
@@ -600,6 +600,18 @@
       }
     ],
     "other_notice": [
+      {
+        "department": "NEIGRIHMS",
+        "sourceUrl": "https://neigrihms.gov.in/adsnotification.html",
+        "url": "https://neigrihms.gov.in/Latest%20News/estt-2/2026/Notification%20and%20list%20of%20Eligible%20&%20Not%20Eligible%20Junior%20Resident%20Candidates%20(6th%20Cut%20Off%20Date).pdf",
+        "title": "Notification and list of Eligible & Not Eligible Junior Resident Candidates (6th Cut Off Date)",
+        "category": "other_notice",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "publishedLabel": "01 Dec 2026",
+        "sortValue": 1796083200000,
+        "score": 40,
+        "context": "01-12-2026"
+      },
       {
         "department": "MSRLS",
         "sourceUrl": "https://msrls.nic.in/recruitments",
@@ -718,7 +730,7 @@
         "publishedLabel": "10 Nov 2026",
         "sortValue": 1794268800000,
         "score": 7,
-        "context": "le-main-frame-row-item views-row views-row-2 views-row-odd views-row-first item-list-slider\"> Advertisement for various posts 11/11/2026 10/11/2026 NOTIFICATION: Shortlisted candidates for the Written Examination, Skill Test (Practical) and Personal"
+        "context": "le-main-frame-row-item views-row views-row-2 views-row-odd views-row-first item-list-slider\"> Advertisement for various posts 11/11/2026 10/11/2026 NOTIFICATION: Personal Interview for absorption of staff to the post of Accounts Officer at SMMU <sp"
       },
       {
         "department": "NEIGRIHMS",
@@ -875,23 +887,35 @@
         "sortValue": 1783468800000,
         "score": 12,
         "context": "> Note: Better viewed in Chrome Browser --> Jul 29 2026 [NEW] Public Notice for online Registration of Meritorious students for IT Awards Academic Year 2026 Jul 29 2026 [NEW] Jul 08 2026 [NEW] Quotations for fabrication, printing, supply, and installation of approved branding creatives and graphics in ITI Shillong, Polytechnic Shillong and ITI Tura for the Data and AI Labs Jul 01 2026 [NEW] <a href=\"pdf/Examination Notice for AI Tra"
-      },
-      {
-        "department": "Education Dept",
-        "sourceUrl": "https://megeducation.gov.in/edu_dept/pages/notification.html",
-        "url": "https://megeducation.gov.in/edu_dept/notices_and_circulars/2026/Superannuation%20non%20academic%20employees.pdf",
-        "title": "No. EDN.178/2023/Part/107 Dated 06-07-2026",
-        "category": "other_notice",
-        "publishedAt": "2026-07-06T00:00:00.000Z",
-        "publishedLabel": "06 Jul 2026",
-        "sortValue": 1783296000000,
-        "score": 40,
-        "context": "Notification regarding the age of superannuation for \"non-academic employees\" engaged under Samagra Shiksha in the State, District & Block Level Offices (06.07.2026) (PDF, opens in a new window) (200kb)"
       }
     ]
   },
   "displayGrouped": {
     "recruitment": [
+      {
+        "department": "NEIGRIHMS Result",
+        "sourceUrl": "https://neigrihms.gov.in/adsresults.html",
+        "url": "https://neigrihms.gov.in/Latest%20News/Other/2026/Selection%20of%20Candidate%20for%20the%20posts%20of%20Multi-Tasking%20Staff%20on%20contractual%20basis%20in%20the%20State%20Level%20VRDL.pdf",
+        "title": "Selection of Candidate for the posts of Multi-Tasking Staff on contractual basis in the State Level VRDL",
+        "category": "recruitment",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "publishedLabel": "01 Dec 2026",
+        "sortValue": 1796083200000,
+        "score": 40,
+        "context": "01.12.2026"
+      },
+      {
+        "department": "NEIGRIHMS Result",
+        "sourceUrl": "https://neigrihms.gov.in/adsresults.html",
+        "url": "https://neigrihms.gov.in/Latest%20News/Other/2026/Selection%20of%20Candidate%20for%20the%20posts%20of%20Research%20Scientist-I%20Medical%20on%20contractual%20basis%20in%20the%20State%20Level%20VRDL.pdf",
+        "title": "Selection of Candidate for the posts of Research Scientist-I Medical on contractual basis in the State Level VRDL",
+        "category": "recruitment",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "publishedLabel": "01 Dec 2026",
+        "sortValue": 1796083200000,
+        "score": 40,
+        "context": "01.12.2026"
+      },
       {
         "department": "MPSC",
         "sourceUrl": "https://mpsc.meghalaya.gov.in/advertisements.html",
@@ -907,136 +931,88 @@
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52393",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52393",
         "title": "Advertisement for Grade IV Posts (Peon, Cleaner, Sweeper & Chowkidar) at Meghalaya Administrative Training Institute (MATI), Mawdiangdiang, Shillong",
         "category": "recruitment",
         "publishedAt": "2026-11-24T00:00:00.000Z",
         "publishedLabel": "24 Nov 2026",
         "sortValue": 1795478400000,
         "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 25th November, 2026 Date: 25 Nov 2026 Date: 24 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 21st November, 2026 <span class=\"views-label views-label-field-d"
-      },
-      {
-        "department": "NEIGRIHMS",
-        "sourceUrl": "https://neigrihms.gov.in/adsnotification.html",
-        "url": "https://neigrihms.gov.in/Latest%20News/estt-1/2026/Advertisement%20for%20Dental%20Consultant%20.pdf",
-        "title": "Advertisement for engagement of 1 (one) Dental Consultant Specialist on contract basis",
-        "category": "recruitment",
-        "publishedAt": "2026-11-17T00:00:00.000Z",
-        "publishedLabel": "17 Nov 2026",
-        "sortValue": 1794873600000,
-        "score": 40,
-        "context": "17-11-2026"
-      },
-      {
-        "department": "NEIGRIHMS",
-        "sourceUrl": "https://neigrihms.gov.in/adsnotification.html",
-        "url": "https://neigrihms.gov.in/Latest%20News/Other/2026/Advertisement%20for%20various%20posts%20on%20contractual%20basis%20under%20the%20project%20IRDL%20in%20the%20Dept.%20of%20Microbiology.pdf",
-        "title": "Advertisement for various posts on contractual basis under the project IRDL in the Dept. of Microbiology",
-        "category": "recruitment",
-        "publishedAt": "2026-11-17T00:00:00.000Z",
-        "publishedLabel": "17 Nov 2026",
-        "sortValue": 1794873600000,
-        "score": 40,
-        "context": "17-11-2026"
-      },
-      {
-        "department": "NEIGRIHMS",
-        "sourceUrl": "https://neigrihms.gov.in/adsnotification.html",
-        "url": "https://neigrihms.gov.in/Latest%20News/Other/2026/advertisement%20for%20the%20various%20post.%20under%20the%20project%20of%20VRDL.pdf",
-        "title": "Advertisement for various posts under the project of VRDL",
-        "category": "recruitment",
-        "publishedAt": "2026-11-17T00:00:00.000Z",
-        "publishedLabel": "17 Nov 2026",
-        "sortValue": 1794873600000,
-        "score": 40,
-        "context": "17-11-2026"
-      },
-      {
-        "department": "NEIGRIHMS",
-        "sourceUrl": "https://neigrihms.gov.in/adsnotification.html",
-        "url": "https://neigrihms.gov.in/Latest%20News/estt-2/2026/Notice%20-%20Last%20date%20for%20submission%20of%20application%20for%20the%20post%20of%20Deputy%20Director%20(Admn).pdf",
-        "title": "Notice - Last date for submission of application for the post of Deputy Director (Admn)",
-        "category": "recruitment",
-        "publishedAt": "2026-11-17T00:00:00.000Z",
-        "publishedLabel": "17 Nov 2026",
-        "sortValue": 1794873600000,
-        "score": 40,
-        "context": "17-11-2026"
+        "context": "pan> Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 25th November, 2026 Date: 25 Nov 2026 Date: 24 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 21st November, 2026 <span class=\"views-label views-lab"
       }
     ],
     "result": [
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52422",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52422",
         "title": "Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 28th November, 2026",
         "category": "result",
         "publishedAt": "2026-11-28T00:00:00.000Z",
         "publishedLabel": "28 Nov 2026",
         "sortValue": 1795824000000,
         "score": 7,
-        "context": "Office Wise Search Date: 28 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 27th November, 2026 <span class=\"views-label views-label-field-d"
+        "context": "e Search Date: 28 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 27th November, 2026 <span class=\"views-label views-lab"
       },
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52409",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52409",
         "title": "Declaration of the Results for the post of Staff Nurse on contractual basis in West Jaintia Hills District, Jowai",
         "category": "result",
         "publishedAt": "2026-11-27T00:00:00.000Z",
         "publishedLabel": "27 Nov 2026",
         "sortValue": 1795737600000,
         "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 27th November, 2026 Date: 27 Nov 2026 Date: 27 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 26th November, 2026 <span class=\"views-label views-label-field-d"
+        "context": "pan> Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 27th November, 2026 Date: 27 Nov 2026 Date: 27 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 26th November, 2026 <span class=\"views-label views-lab"
       },
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52421",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52421",
         "title": "Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 27th November, 2026",
         "category": "result",
         "publishedAt": "2026-11-27T00:00:00.000Z",
         "publishedLabel": "27 Nov 2026",
         "sortValue": 1795737600000,
         "score": 7,
-        "context": "s=\"item-list\"> Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 28th November, 2026 Date: 28 Nov 2026 Date: 27 Nov 2026 Declaration of the Results for the post of Staff Nurse on contractual basis in West Jaintia Hills District, Jowai <span class=\"views-labe"
+        "context": "st\"> Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 28th November, 2026 Date: 28 Nov 2026 Date: 27 Nov 2026 Declaration of the Results for the post of Staff Nurse on contractual basis in West Jaintia Hills District, Jowai <span class=\""
       },
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52420",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52420",
         "title": "Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 26th November, 2026",
         "category": "result",
         "publishedAt": "2026-11-26T00:00:00.000Z",
         "publishedLabel": "26 Nov 2026",
         "sortValue": 1795651200000,
         "score": 7,
-        "context": "/li> Declaration of the Results for the post of Staff Nurse on contractual basis in West Jaintia Hills District, Jowai Date: 27 Nov 2026 Date: 26 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 25th November, 2026 <span class=\"views-label views-label-field-d"
+        "context": "Declaration of the Results for the post of Staff Nurse on contractual basis in West Jaintia Hills District, Jowai Date: 27 Nov 2026 Date: 26 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 25th November, 2026 <span class=\"views-label views-lab"
       },
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52419",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52419",
         "title": "Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 25th November, 2026",
         "category": "result",
         "publishedAt": "2026-11-25T00:00:00.000Z",
         "publishedLabel": "25 Nov 2026",
         "sortValue": 1795564800000,
         "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 26th November, 2026 Date: 26 Nov 2026 Date: 25 Nov 2026 Advertisement for Grade IV Posts (Peon, Cleaner, Sweeper & Chowkidar) at Meghalaya Administrative Training Institute (MATI), Mawdiangdiang, Shillong <div class=\"views-field views-field-fi"
+        "context": "pan> Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 26th November, 2026 Date: 26 Nov 2026 Date: 25 Nov 2026 Advertisement for Grade IV Posts (Peon, Cleaner, Sweeper & Chowkidar) at Meghalaya Administrative Training Institute (MATI), Mawdiangdiang, Shillong <div class=\"views-field view"
       },
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52418",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52418",
         "title": "Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 21st November, 2026",
         "category": "result",
         "publishedAt": "2026-11-21T00:00:00.000Z",
         "publishedLabel": "21 Nov 2026",
         "sortValue": 1795219200000,
         "score": 7,
-        "context": "ield views-field-title\"> Advertisement for Grade IV Posts (Peon, Cleaner, Sweeper & Chowkidar) at Meghalaya Administrative Training Institute (MATI), Mawdiangdiang, Shillong Date: 24 Nov 2026 Date: 21 Nov 2026 Notice - List of Selected Candidates for the Walk-in-Interview to the post of Radiotherapy Technician on contractual basis under DAE Cancer Wing (Radiotherapy Services Phase-II) Civil Hospital, Shillong </"
+        "context": "-field-title\"> Advertisement for Grade IV Posts (Peon, Cleaner, Sweeper & Chowkidar) at Meghalaya Administrative Training Institute (MATI), Mawdiangdiang, Shillong Date: 24 Nov 2026 Date: 21 Nov 2026 Notice - List of Selected Candidates for the Walk-in-Interview to the post of Radiotherapy Technician on contractual basis under DAE Cancer Wing (Radiotherapy Services Phase-II) Civil Hospital, Shil"
       },
       {
         "department": "West Garo Hills",
@@ -1065,26 +1041,26 @@
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52366",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52366",
         "title": "Notice - List of Selected Candidates for the Walk-in-Interview to the post of Radiotherapy Technician on contractual basis under DAE Cancer Wing (Radiotherapy Services Phase-II) Civil Hospital, Shillong",
         "category": "result",
         "publishedAt": "2026-11-20T00:00:00.000Z",
         "publishedLabel": "20 Nov 2026",
         "sortValue": 1795132800000,
         "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 21st November, 2026 Date: 21 Nov 2026 Date: 20 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 20th November, 2026 <span class=\"views-label views-label-field-d"
+        "context": "pan> Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 21st November, 2026 Date: 21 Nov 2026 Date: 20 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 20th November, 2026 <span class=\"views-label views-lab"
       },
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52417",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52417",
         "title": "Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 20th November, 2026",
         "category": "result",
         "publishedAt": "2026-11-20T00:00:00.000Z",
         "publishedLabel": "20 Nov 2026",
         "sortValue": 1795132800000,
         "score": 7,
-        "context": "\"> Notice - List of Selected Candidates for the Walk-in-Interview to the post of Radiotherapy Technician on contractual basis under DAE Cancer Wing (Radiotherapy Services Phase-II) Civil Hospital, Shillong Date: 20 Nov 2026 Date: 20 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 19th November, 2026 <span class=\"views-label views-label-field-d"
+        "context": "\"/index.php/recruitment/content/52366\">Notice - List of Selected Candidates for the Walk-in-Interview to the post of Radiotherapy Technician on contractual basis under DAE Cancer Wing (Radiotherapy Services Phase-II) Civil Hospital, Shillong Date: 20 Nov 2026 Date: 20 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 19th November, 2026 <span class=\"views-label views-lab"
       },
       {
         "department": "MPSC notice",
@@ -1113,14 +1089,14 @@
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52416",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52416",
         "title": "Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 19th November, 2026",
         "category": "result",
         "publishedAt": "2026-11-19T00:00:00.000Z",
         "publishedLabel": "19 Nov 2026",
         "sortValue": 1795046400000,
         "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 20th November, 2026 Date: 20 Nov 2026 Date: 19 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 18th November, 2026 <span class=\"views-label views-label-field-d"
+        "context": "pan> Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 20th November, 2026 Date: 20 Nov 2026 Date: 19 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 18th November, 2026 <span class=\"views-label views-lab"
       },
       {
         "department": "NEIGRIHMS Result",
@@ -1185,14 +1161,14 @@
       {
         "department": "Meghalaya Govt",
         "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52415",
+        "url": "https://www.meghalaya.gov.in/index.php/recruitment/content/52415",
         "title": "Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 18th November, 2026",
         "category": "result",
         "publishedAt": "2026-11-18T00:00:00.000Z",
         "publishedLabel": "18 Nov 2026",
         "sortValue": 1794960000000,
         "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 19th November, 2026 Date: 19 Nov 2026 Date: 18 Nov 2026 Rolling Advertisement for the posts of Assistant Professor, Senior Resident, Tutor/Demonstrator in various disciplines for the Shillong Medical College <div class=\"views-field views-field-fie"
+        "context": "pan> Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 19th November, 2026 Date: 19 Nov 2026 Date: 18 Nov 2026 Rolling Advertisement for the posts of Assistant Professor, Senior Resident, Tutor/Demonstrator in various disciplines for the Shillong Medical College <div class=\"views-field views"
       },
       {
         "department": "Meghalaya Police",
@@ -1205,54 +1181,6 @@
         "sortValue": 1794960000000,
         "score": 7,
         "context": "2026-11-18 <div class=\"vi"
-      },
-      {
-        "department": "MPSC notice",
-        "sourceUrl": "https://mpsc.meghalaya.gov.in/index.htm",
-        "url": "https://mpsc.meghalaya.gov.in/results/Result20Nov2026b.pdf",
-        "title": "The result of Personal Interview to the post of Publicity Assistant-cum-Khasi Translator under the Directorate of Sericulture & Weaving Department of Textiles [March 2026] conducted on the 18th November 2026 is hereby declared.",
-        "category": "result",
-        "publishedAt": "2026-11-17T00:00:00.000Z",
-        "publishedLabel": "17 Nov 2026",
-        "sortValue": 1794873600000,
-        "score": 12,
-        "context": "reby declared. The result of Personal Interview to the post of Librarian in the Directorate of Soil and Water Conservation Deptt [Dec 2025] conducted on the 18th November 2026 is hereby declared. The result of Personal Interview to the post of Wireman Instructor under the Directorate of Employment & Craftsmen Training, Department of Labour Employment and Skill Development [March 2026] conducted on the 17th November 2026 is hereby declared."
-      },
-      {
-        "department": "MPSC notice",
-        "sourceUrl": "https://mpsc.meghalaya.gov.in/index.htm",
-        "url": "https://mpsc.meghalaya.gov.in/results/Result20Nov2026a.pdf",
-        "title": "The result of Personal Interview to the post of Wireman Instructor under the Directorate of Employment & Craftsmen Training, Department of Labour Employment and Skill Development [March 2026] conducted on the 17th November 2026 is hereby declared.",
-        "category": "result",
-        "publishedAt": "2026-11-17T00:00:00.000Z",
-        "publishedLabel": "17 Nov 2026",
-        "sortValue": 1794873600000,
-        "score": 12,
-        "context": "The result of Personal Interview to the post of Publicity Assistant-cum-Khasi Translator under the Directorate of Sericulture & Weaving Department of Textiles [March 2026] conducted on the 18th November 2026 is hereby declared. The result of Screening Test to the post of Junior Engineer (Electrical) under P. W.D. (December 2021) is hereby declared. <img src=\"img/new.gif\" alt=\"New icon"
-      },
-      {
-        "department": "MPSC result",
-        "sourceUrl": "https://mpsc.meghalaya.gov.in/index.htm#parentHorizontalTab3",
-        "url": "https://mpsc.meghalaya.gov.in/results/Result20Nov2026b.pdf",
-        "title": "The result of Personal Interview to the post of Publicity Assistant-cum-Khasi Translator under the Directorate of Sericulture & Weaving Department of Textiles [March 2026] conducted on the 18th November 2026 is hereby declared.",
-        "category": "result",
-        "publishedAt": "2026-11-17T00:00:00.000Z",
-        "publishedLabel": "17 Nov 2026",
-        "sortValue": 1794873600000,
-        "score": 12,
-        "context": "reby declared. The result of Personal Interview to the post of Librarian in the Directorate of Soil and Water Conservation Deptt [Dec 2025] conducted on the 18th November 2026 is hereby declared. The result of Personal Interview to the post of Wireman Instructor under the Directorate of Employment & Craftsmen Training, Department of Labour Employment and Skill Development [March 2026] conducted on the 17th November 2026 is hereby declared."
-      },
-      {
-        "department": "MPSC result",
-        "sourceUrl": "https://mpsc.meghalaya.gov.in/index.htm#parentHorizontalTab3",
-        "url": "https://mpsc.meghalaya.gov.in/results/Result20Nov2026a.pdf",
-        "title": "The result of Personal Interview to the post of Wireman Instructor under the Directorate of Employment & Craftsmen Training, Department of Labour Employment and Skill Development [March 2026] conducted on the 17th November 2026 is hereby declared.",
-        "category": "result",
-        "publishedAt": "2026-11-17T00:00:00.000Z",
-        "publishedLabel": "17 Nov 2026",
-        "sortValue": 1794873600000,
-        "score": 12,
-        "context": "The result of Personal Interview to the post of Publicity Assistant-cum-Khasi Translator under the Directorate of Sericulture & Weaving Department of Textiles [March 2026] conducted on the 18th November 2026 is hereby declared. The result of Screening Test to the post of Junior Engineer (Electrical) under P. W.D. (December 2021) is hereby declared. <img src=\"img/new.gif\" alt=\"New icon"
       }
     ],
     "admit_card": []
