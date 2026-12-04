@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T08:30:31.937Z",
-  "generatedAtLabel": "03 December 2026 at 02:00 pm",
+  "generatedAt": "2026-12-04T06:55:35.799Z",
+  "generatedAtLabel": "04 December 2026 at 12:25 pm",
   "siteName": "Meghalaya Jobs 2026",
   "latestJobsUrl": "https://www.meghalayajobs.in",
   "publicBaseUrl": "https://meghalayajobs.github.io/meghalaya-jobs",
@@ -13,7 +13,7 @@
   "latestPostCount": 18,
   "displayCounts": {
     "recruitment": 7,
-    "result": 15,
+    "result": 13,
     "admit_card": 0
   },
   "sourceCount": 22,
@@ -1133,30 +1133,6 @@
         "sortValue": 1795132800000,
         "score": 7,
         "context": "pan> Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 21st November, 2026 Date: 21 Nov 2026 Date: 20 Nov 2026 Notice - List of Selected Candidates for the Walk-in-Interview to the post of Radiotherapy Technician on contractual basis under DAE Cancer Wing (Radiotherapy Services Phase-II) Civil Hospital, Shil"
-      },
-      {
-        "department": "MPSC notice",
-        "sourceUrl": "https://mpsc.meghalaya.gov.in/index.htm",
-        "url": "https://mpsc.meghalaya.gov.in/results/Result27Nov2026a.pdf",
-        "title": "The result of the Written Examination for the Half Yearly Department Examination for IAS Officers held from the 09th November,2026 to 12th November, 2026 is hereby declared.",
-        "category": "result",
-        "publishedAt": "2026-11-19T00:00:00.000Z",
-        "publishedLabel": "19 Nov 2026",
-        "sortValue": 1795046400000,
-        "score": 12,
-        "context": "w-footer-tab\"> More about Advertisements The result of Personal Interview to the post of JUNIOR ENGINEER (ELECTRICAL) UNDER P.W.D (DEC 2021) conducted on the 19th November 2026 is hereby declared. <a href=\"results/Result20Nov2026c.pdf"
-      },
-      {
-        "department": "MPSC result",
-        "sourceUrl": "https://mpsc.meghalaya.gov.in/index.htm#parentHorizontalTab3",
-        "url": "https://mpsc.meghalaya.gov.in/results/Result27Nov2026a.pdf",
-        "title": "The result of the Written Examination for the Half Yearly Department Examination for IAS Officers held from the 09th November,2026 to 12th November, 2026 is hereby declared.",
-        "category": "result",
-        "publishedAt": "2026-11-19T00:00:00.000Z",
-        "publishedLabel": "19 Nov 2026",
-        "sortValue": 1795046400000,
-        "score": 12,
-        "context": "w-footer-tab\"> More about Advertisements The result of Personal Interview to the post of JUNIOR ENGINEER (ELECTRICAL) UNDER P.W.D (DEC 2021) conducted on the 19th November 2026 is hereby declared. <a href=\"results/Result20Nov2026c.pdf"
       }
     ],
     "admit_card": []
