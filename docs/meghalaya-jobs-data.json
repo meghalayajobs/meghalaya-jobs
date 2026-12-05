@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T22:54:32.789Z",
-  "generatedAtLabel": "05 December 2026 at 04:24 am",
+  "generatedAt": "2026-12-05T03:59:24.870Z",
+  "generatedAtLabel": "05 December 2026 at 09:29 am",
   "siteName": "Meghalaya Jobs 2026",
   "latestJobsUrl": "https://www.meghalayajobs.in",
   "publicBaseUrl": "https://meghalayajobs.github.io/meghalaya-jobs",
@@ -13,7 +13,7 @@
   "latestPostCount": 18,
   "displayCounts": {
     "recruitment": 8,
-    "result": 14,
+    "result": 10,
     "admit_card": 0
   },
   "sourceCount": 22,
@@ -754,7 +754,7 @@
         "publishedLabel": "10 Nov 2026",
         "sortValue": 1794268800000,
         "score": 7,
-        "context": "sp; 11/11/2026 10/11/2026 NOTIFICATION: Personal Interview for absorption of staff to the post of Accounts Officer at SMMU <span class=\"date-"
+        "context": "sp; 11/11/2026 10/11/2026 NOTIFICATION: Shortlisted candidates for the Written Examination, Skill Test (Practical) and Personal Interview for t"
       },
       {
         "department": "NEIGRIHMS",
@@ -1109,54 +1109,6 @@
         "sortValue": 1795219200000,
         "score": 7,
         "context": "ield views-field-title\"> Advertisement for Grade IV Posts (Peon, Cleaner, Sweeper & Chowkidar) at Meghalaya Administrative Training Institute (MATI), Mawdiangdiang, Shillong Date: 24 Nov 2026 Date: 21 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 20th November, 2026 <span class=\"views-label views-label-field-d"
-      },
-      {
-        "department": "West Garo Hills",
-        "sourceUrl": "https://westgarohills.gov.in/documents/",
-        "url": "https://cdn.s3waas.gov.in/s3f9a40a4780f5e1306c46f1c8daecee3b/uploads/2026/11/17955166887266.pdf",
-        "title": "Result of Written Test on Local Language",
-        "category": "result",
-        "publishedAt": "2026-11-20T00:00:00.000Z",
-        "publishedLabel": "20 Nov 2026",
-        "sortValue": 1795132800000,
-        "score": 40,
-        "context": "20/11/2026 View (278 KB)"
-      },
-      {
-        "department": "Health Dept",
-        "sourceUrl": "https://meghealth.gov.in/index.html",
-        "url": "https://meghealth.gov.in/news/Further%20Shortlisting%20For%20Document%20Verification-%20Staff%20Nurse.pdf",
-        "title": "Further Shortlisting For Document Verification- Staff Nurse",
-        "category": "result",
-        "publishedAt": "2026-11-20T00:00:00.000Z",
-        "publishedLabel": "20 Nov 2026",
-        "sortValue": 1795132800000,
-        "score": 12,
-        "context": "List of qualified candidates for a personal interview (Round 1) for the post of Regional Coordinator (Garo Region) List of qualified candidates for a personal interview for the post of ICU Technician Notification for Stray Round 2 Counselling for 1st Year BAMS Course to IA Ayurvedic Medical College, USTM for the AY 2026-27 | Short-listed Candidates <a href=\"news/2026-11-20-N"
-      },
-      {
-        "department": "Meghalaya Govt",
-        "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52366",
-        "title": "Notice - List of Selected Candidates for the Walk-in-Interview to the post of Radiotherapy Technician on contractual basis under DAE Cancer Wing (Radiotherapy Services Phase-II) Civil Hospital, Shillong",
-        "category": "result",
-        "publishedAt": "2026-11-20T00:00:00.000Z",
-        "publishedLabel": "20 Nov 2026",
-        "sortValue": 1795132800000,
-        "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 20th November, 2026 Date: 20 Nov 2026 Date: 20 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 19th November, 2026 <span class=\"views-label views-label-field-d"
-      },
-      {
-        "department": "Meghalaya Govt",
-        "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52417",
-        "title": "Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 20th November, 2026",
-        "category": "result",
-        "publishedAt": "2026-11-20T00:00:00.000Z",
-        "publishedLabel": "20 Nov 2026",
-        "sortValue": 1795132800000,
-        "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 21st November, 2026 Date: 21 Nov 2026 Date: 20 Nov 2026 Notice - List of Selected Candidates for the Walk-in-Interview to the post of Radiotherapy Technician on contractual basis under DAE Cancer Wing (Radiotherapy Services Phase-II) Civil Hospital, Shillong </"
       }
     ],
     "admit_card": []
