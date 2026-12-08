@@ -1,24 +1,60 @@
 {
-  "generatedAt": "2026-12-08T00:12:06.956Z",
-  "generatedAtLabel": "08 December 2026 at 05:42 am",
+  "generatedAt": "2026-12-08T11:29:51.019Z",
+  "generatedAtLabel": "08 December 2026 at 04:59 pm",
   "siteName": "Meghalaya Jobs 2026",
   "latestJobsUrl": "https://www.meghalayajobs.in",
   "publicBaseUrl": "https://meghalayajobs.github.io/meghalaya-jobs",
   "counts": {
     "recruitment": 24,
-    "admit_card": 0,
+    "admit_card": 1,
     "result": 24,
     "other_notice": 24
   },
   "latestPostCount": 18,
   "displayCounts": {
-    "recruitment": 8,
-    "result": 10,
-    "admit_card": 0
+    "recruitment": 10,
+    "result": 11,
+    "admit_card": 1
   },
   "sourceCount": 22,
   "grouped": {
     "recruitment": [
+      {
+        "department": "Meghalaya Govt",
+        "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
+        "url": "https://www.meghalaya.gov.in/recruitment/content/52492",
+        "title": "Advertisement-I: Recruitment of Microbiologist on Contractual Basis at 100 Bedded District MCH Hospital, Jowai, West Jaintia Hills, Meghalaya",
+        "category": "recruitment",
+        "publishedAt": "2026-12-07T00:00:00.000Z",
+        "publishedLabel": "07 Dec 2026",
+        "sortValue": 1796601600000,
+        "score": 7,
+        "context": "Office Wise Search Date: 07 Dec 2026 Advertisement-II: Recruitment of MHO, Staff Nurse and ANM on Contractual Basis under 100 Bedded District MCH Hospital, Jowai, West Jaintia Hills, Meghalaya <div class=\"views-field views-field"
+      },
+      {
+        "department": "Meghalaya Govt",
+        "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
+        "url": "https://www.meghalaya.gov.in/recruitment/content/52493",
+        "title": "Advertisement-II: Recruitment of MHO, Staff Nurse and ANM on Contractual Basis under 100 Bedded District MCH Hospital, Jowai, West Jaintia Hills, Meghalaya",
+        "category": "recruitment",
+        "publishedAt": "2026-12-07T00:00:00.000Z",
+        "publishedLabel": "07 Dec 2026",
+        "sortValue": 1796601600000,
+        "score": 7,
+        "context": "ss=\"views-field views-field-title\"> Advertisement-I: Recruitment of Microbiologist on Contractual Basis at 100 Bedded District MCH Hospital, Jowai, West Jaintia Hills, Meghalaya Date: 07 Dec 2026 Date: 07 Dec 2026 Recruitment Notice for Staff Nurse - Zonal Skill Lab on contractual basis under NHM, West Jaintia Hills, Meghalaya <span class=\"views-lab"
+      },
+      {
+        "department": "Meghalaya Govt",
+        "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
+        "url": "https://www.meghalaya.gov.in/recruitment/content/52491",
+        "title": "Recruitment Notice for Staff Nurse - Zonal Skill Lab on contractual basis under NHM, West Jaintia Hills, Meghalaya",
+        "category": "recruitment",
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "publishedLabel": "03 Dec 2026",
+        "sortValue": 1796256000000,
+        "score": 7,
+        "context": "d views-field-title\"> Advertisement-II: Recruitment of MHO, Staff Nurse and ANM on Contractual Basis under 100 Bedded District MCH Hospital, Jowai, West Jaintia Hills, Meghalaya Date: 07 Dec 2026 Date: 03 Dec 2026 Corrigendum to the Grade IV Recruitment: MATI to Announce Revised Online Application Schedule Shortly <span class=\"views-label views-labe"
+      },
       {
         "department": "NEIGRIHMS Result",
         "sourceUrl": "https://neigrihms.gov.in/adsresults.html",
@@ -89,7 +125,7 @@
         "publishedLabel": "01 Dec 2026",
         "sortValue": 1796083200000,
         "score": 7,
-        "context": "Office Wise Search Date: 01 Dec 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 1st December, 2026 <span class=\"views-label views-label-field-da"
+        "context": "li> Recruitment Notice for Staff Nurse - Zonal Skill Lab on contractual basis under NHM, West Jaintia Hills, Meghalaya Date: 03 Dec 2026 Date: 01 Dec 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 1st December, 2026 <span class=\"views-label views-label-field-da"
       },
       {
         "department": "MPSC",
@@ -102,18 +138,6 @@
         "sortValue": 1795651200000,
         "score": 40,
         "context": "On behalf of the Government of Meghalaya, Applications are invited on (Online-mode) from citizens of India as per the terms and conditions of this Advertisement for recruitment to the post(s) mentioned below :- Stenographer Grade III under Heads of Department and Stenographer Grade III in Meghalaya Secretariat 26-11-2026 Online Application Application date over"
-      },
-      {
-        "department": "Meghalaya Govt",
-        "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52393",
-        "title": "Advertisement for Grade IV Posts (Peon, Cleaner, Sweeper & Chowkidar) at Meghalaya Administrative Training Institute (MATI), Mawdiangdiang, Shillong",
-        "category": "recruitment",
-        "publishedAt": "2026-11-24T00:00:00.000Z",
-        "publishedLabel": "24 Nov 2026",
-        "sortValue": 1795478400000,
-        "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 25th November, 2026 Date: 25 Nov 2026 Date: 24 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 21st November, 2026 <span class=\"views-label views-label-field-d"
       },
       {
         "department": "NEIGRIHMS",
@@ -185,7 +209,7 @@
         "publishedLabel": "11 Nov 2026",
         "sortValue": 1794355200000,
         "score": 7,
-        "context": "ication-final-result-post-state-mis-coordinator-state-mission-management-unit-smmu\">NOTIFICATION: Final Result for the Post of State MIS Coordinator at State Mission Management Unit (SMMU) 17/11/2026 11/11/2026 NOTIFICATION: Shortlisted candidates for the Written Examination, Skill Test (Practical) a"
+        "context": "fication-final-result-post-state-mis-coordinator-state-mission-management-unit-smmu\">NOTIFICATION: Final Result for the Post of State MIS Coordinator at State Mission Management Unit (SMMU) 17/11/2026 11/11/2026 NOTIFICATION: Shortlisted candidates for the Written Examination, Skill Test (Practical)"
       },
       {
         "department": "MSRLS",
@@ -197,7 +221,19 @@
         "publishedLabel": "09 Nov 2026",
         "sortValue": 1794182400000,
         "score": 7,
-        "context": "FICATION: Shortlisted candidates for the Written Examination, Skill Test (Practical) and Personal Interview for the Post of District Functional Specialist - Information Technology (DFS-IT) 09/11/2026 09/11/2026 NOTIFICATION : Shortlisted candidates for the Presentation and Personal Interview for th"
+        "context": "IFICATION: Shortlisted candidates for the Written Examination, Skill Test (Practical) and Personal Interview for the Post of District Functional Specialist - Information Technology (DFS-IT) 09/11/2026 09/11/2026 NOTIFICATION : Shortlisted candidates for the Presentation and Personal Interview for t"
+      },
+      {
+        "department": "Health Dept",
+        "sourceUrl": "https://meghealth.gov.in/index.html",
+        "url": "https://megedistrict.gov.in/directApply.do?serviceId=1560",
+        "title": "Apply Here",
+        "category": "recruitment",
+        "publishedAt": "2026-11-06T00:00:00.000Z",
+        "publishedLabel": "06 Nov 2026",
+        "sortValue": 1793923200000,
+        "score": 6,
+        "context": "for Stray Round Counselling for Admission to 1st Year BAMS AY 2026-27at IA Ayurvedic Medical College (IAMC), USTM, Meghalaya Advertisement for the posts of Radiotheraphy Technicians on contractual basis for Shillong Medical College | Advertisement - Walk-In Interview for the posts of Medical Physicist cum Radiation Safety Officer and Medical Physicist on contractual basis under Phase-II Radiotheraphy Services DAE Wing, Civil Hospital, Shillong <a href=\"news/2026-11-06-DHSMER-152-USTM-MBBS-2026-7797-List of eligib"
       },
       {
         "department": "West Garo Hills",
@@ -270,45 +306,22 @@
         "sortValue": 1788134400000,
         "score": 40,
         "context": "31/08/2026 View (375 KB)"
-      },
-      {
-        "department": "Information Tech.",
-        "sourceUrl": "https://ditmeghalaya.gov.in/index.html",
-        "url": "https://ditmeghalaya.gov.in/pdf/eligible%20candidates%20to%20appear%20for%20the%20Interview%20Test%20for%20the%203%20(three)%20contractual%20posts%20of%20AI%20Trainer.pdf",
-        "title": "eligible candidates to appear for the Interview for the 3 (three) contractual posts of AI Trainer in ITI Rynjah, Shillong, Shillong Polytechnic and ITI Tura",
-        "category": "recruitment",
-        "publishedAt": "2026-08-26T00:00:00.000Z",
-        "publishedLabel": "26 Aug 2026",
-        "sortValue": 1787702400000,
-        "score": 12,
-        "context": "search\"/> News Oct 05 2026 [NEW] Addendum to the Provisional list of eligible candidates for IT Awards 2026 Aug 26 2026 [NEW] Aug 26 2026 [NEW] eligible candidates to appear for the Interview for the 3 (three) contractual posts of Lab Assistant in ITI Rynjah, Shillong, Shillong Polytechnic and ITI Tura Aug 03 2026 [NEW] -->"
-      },
-      {
-        "department": "Information Tech.",
-        "sourceUrl": "https://ditmeghalaya.gov.in/index.html",
-        "url": "https://ditmeghalaya.gov.in/pdf/eligible%20candidates%20to%20appear%20for%20the%20Interview%20Test%20for%20the%203%20(three)%20contractual%20posts%20of%20Lab%20Assistant.pdf",
-        "title": "eligible candidates to appear for the Interview for the 3 (three) contractual posts of Lab Assistant in ITI Rynjah, Shillong, Shillong Polytechnic and ITI Tura",
-        "category": "recruitment",
-        "publishedAt": "2026-08-03T00:00:00.000Z",
-        "publishedLabel": "03 Aug 2026",
-        "sortValue": 1785715200000,
-        "score": 12,
-        "context": "> Aug 26 2026 [NEW] eligible candidates to appear for the Interview for the 3 (three) contractual posts of AI Trainer in ITI Rynjah, Shillong, Shillong Polytechnic and ITI Tura Aug 26 2026 [NEW] Aug 03 2026 [NEW] --> The Online IT Awards 2025 Registration for Meritorious Students of MBOSE Class X, XII,ICSE,ISC, CBSE Class X, Class XII Boards is now closed Click Here Note: Better viewed in Chrome Browser --> </li"
-      },
-      {
-        "department": "Information Tech.",
-        "sourceUrl": "https://ditmeghalaya.gov.in/index.html",
-        "url": "https://ditmeghalaya.gov.in/pdf/Examination%20Notice%20for%20AI%20Trainer%20and%20Lab%20Assistant.pdf",
-        "title": "Examination Notice for recruitment to the contractual posts of AI Trainer and Lab Assistant in Polytechnic Shillong, ITI Shillong and ITI Tura.",
-        "category": "recruitment",
-        "publishedAt": "2026-06-25T00:00:00.000Z",
-        "publishedLabel": "25 Jun 2026",
-        "sortValue": 1782345600000,
-        "score": 12,
-        "context": "s Of Laptops During Academic Year 2026 Jul 08 2026 [NEW] Quotations for fabrication, printing, supply, and installation of approved branding creatives and graphics in ITI Shillong, Polytechnic Shillong and ITI Tura for the Data and AI Labs Jul 01 2026 [NEW] Jun 25 2026 [NEW] Syllabus for the Online Recruitment Test for the 3 (three) contractual posts each of AI Trainer & Lab Assistant in ITI Rynjah, Shillong, Shillong Polytechnic and ITI Tura Jun 24 2026 [NEW] <a href=\"pdf/eligible candidates to appear for the Online Rec"
       }
     ],
-    "admit_card": [],
+    "admit_card": [
+      {
+        "department": "MSRLS",
+        "sourceUrl": "https://msrls.nic.in/recruitments",
+        "url": "https://msrls.nic.in/admit-card-written-examination-post-project-executive-non-farm-livelihoods-promotion-pe-nflp-both",
+        "title": "Admit Card for the written examination for the Post Project Executive Non-Farm Livelihoods Promotion (PE-NFLP) for both Khasi Hills and Garo Hills Region",
+        "category": "admit_card",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "publishedLabel": "08 Dec 2026",
+        "sortValue": 1796688000000,
+        "score": 7,
+        "context": "nt 08/12/2026 NOTIFICAT"
+      }
+    ],
     "result": [
       {
         "department": "MSRLS",
@@ -320,7 +333,7 @@
         "publishedLabel": "07 Dec 2026",
         "sortValue": 1796601600000,
         "score": 7,
-        "context": "nt 07/12/2026 NOTIFIC"
+        "context": "for the Post Project Executive Non-Farm Livelihoods Promotion (PE-NFLP) for both Khasi Hills and Garo Hills Region 08/12/2026 07/12/2026 NOTIFICA"
       },
       {
         "department": "MSRLS",
@@ -332,7 +345,7 @@
         "publishedLabel": "03 Dec 2026",
         "sortValue": 1796256000000,
         "score": 7,
-        "context": "or the Post Project Executive Non-Farm Livelihoods Promotion (PE-NFLP) for both Khasi Hills and Garo Hills Region. 07/12/2026 03/12/2026 NOTIFICATION: Final"
+        "context": "for the Post Project Executive Non-Farm Livelihoods Promotion (PE-NFLP) for both Khasi Hills and Garo Hills Region. 07/12/2026 03/12/2026 NOTIFICATION: Final"
       },
       {
         "department": "Meghalaya Govt",
@@ -344,7 +357,7 @@
         "publishedLabel": "01 Dec 2026",
         "sortValue": 1796083200000,
         "score": 7,
-        "context": "ist\"> Corrigendum to the Grade IV Recruitment: MATI to Announce Revised Online Application Schedule Shortly Date: 01 Dec 2026 Date: 01 Dec 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 30th November, 2026 <span class=\"views-label views-label-field-d"
+        "context": "span> Corrigendum to the Grade IV Recruitment: MATI to Announce Revised Online Application Schedule Shortly Date: 01 Dec 2026 Date: 01 Dec 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 30th November, 2026 <span class=\"views-label views-label-field-d"
       },
       {
         "department": "Meghalaya Govt",
@@ -392,7 +405,19 @@
         "publishedLabel": "27 Nov 2026",
         "sortValue": 1795737600000,
         "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 27th November, 2026 Date: 27 Nov 2026 Date: 27 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 26th November, 2026 <span class=\"views-label views-label-field-d"
+        "context": "ews-field views-field-title\"> Notice - List of Selected Candidates for the posts of Medical Physicist cum Radiation Safety Officer, Medical Physicist and Radiotherapy Technician Date: 27 Nov 2026 Date: 27 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 26th November, 2026 <span class=\"views-label views-label-field-d"
+      },
+      {
+        "department": "Meghalaya Govt",
+        "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
+        "url": "https://www.meghalaya.gov.in/recruitment/content/52496",
+        "title": "Notice - List of Selected Candidates for the posts of Medical Physicist cum Radiation Safety Officer, Medical Physicist and Radiotherapy Technician",
+        "category": "result",
+        "publishedAt": "2026-11-27T00:00:00.000Z",
+        "publishedLabel": "27 Nov 2026",
+        "sortValue": 1795737600000,
+        "score": 7,
+        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 27th November, 2026 Date: 27 Nov 2026 Date: 27 Nov 2026 Declaration of the Results for the post of Staff Nurse on contractual basis in West Jaintia Hills District, Jowai <span class=\"views-labe"
       },
       {
         "department": "Meghalaya Govt",
@@ -404,7 +429,7 @@
         "publishedLabel": "27 Nov 2026",
         "sortValue": 1795737600000,
         "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 28th November, 2026 Date: 28 Nov 2026 Date: 27 Nov 2026 Declaration of the Results for the post of Staff Nurse on contractual basis in West Jaintia Hills District, Jowai <span class=\"views-labe"
+        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 28th November, 2026 Date: 28 Nov 2026 Date: 27 Nov 2026 Notice - List of Selected Candidates for the posts of Medical Physicist cum Radiation Safety Officer, Medical Physicist and Radiotherapy Technician <div class=\"views-field views-field-field-d"
       },
       {
         "department": "Meghalaya Govt",
@@ -431,18 +456,6 @@
         "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 26th November, 2026 Date: 26 Nov 2026 Date: 25 Nov 2026 Advertisement for Grade IV Posts (Peon, Cleaner, Sweeper & Chowkidar) at Meghalaya Administrative Training Institute (MATI), Mawdiangdiang, Shillong <div class=\"views-field views-field-fi"
       },
       {
-        "department": "Meghalaya Govt",
-        "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52418",
-        "title": "Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 21st November, 2026",
-        "category": "result",
-        "publishedAt": "2026-11-21T00:00:00.000Z",
-        "publishedLabel": "21 Nov 2026",
-        "sortValue": 1795219200000,
-        "score": 7,
-        "context": "ield views-field-title\"> Advertisement for Grade IV Posts (Peon, Cleaner, Sweeper & Chowkidar) at Meghalaya Administrative Training Institute (MATI), Mawdiangdiang, Shillong Date: 24 Nov 2026 Date: 21 Nov 2026 Notice - List of Selected Candidates for the Walk-in-Interview to the post of Radiotherapy Technician on contractual basis under DAE Cancer Wing (Radiotherapy Services Phase-II) Civil Hospital, Shillong </"
-      },
-      {
         "department": "West Garo Hills",
         "sourceUrl": "https://westgarohills.gov.in/documents/",
         "url": "https://cdn.s3waas.gov.in/s3f9a40a4780f5e1306c46f1c8daecee3b/uploads/2026/11/17955166887266.pdf",
@@ -464,31 +477,7 @@
         "publishedLabel": "20 Nov 2026",
         "sortValue": 1795132800000,
         "score": 12,
-        "context": "List of qualified candidates for a personal interview (Round 1) for the post of Regional Coordinator (Garo Region) List of qualified candidates for a personal interview for the post of ICU Technician Notification for Stray Round 2 Counselling for 1st Year BAMS Course to IA Ayurvedic Medical College, USTM for the AY 2026-27 | Short-listed Candidates <a href=\"news/2026-11-20-N"
-      },
-      {
-        "department": "Meghalaya Govt",
-        "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52366",
-        "title": "Notice - List of Selected Candidates for the Walk-in-Interview to the post of Radiotherapy Technician on contractual basis under DAE Cancer Wing (Radiotherapy Services Phase-II) Civil Hospital, Shillong",
-        "category": "result",
-        "publishedAt": "2026-11-20T00:00:00.000Z",
-        "publishedLabel": "20 Nov 2026",
-        "sortValue": 1795132800000,
-        "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 21st November, 2026 Date: 21 Nov 2026 Date: 20 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 20th November, 2026 <span class=\"views-label views-label-field-d"
-      },
-      {
-        "department": "Meghalaya Govt",
-        "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52417",
-        "title": "Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 20th November, 2026",
-        "category": "result",
-        "publishedAt": "2026-11-20T00:00:00.000Z",
-        "publishedLabel": "20 Nov 2026",
-        "sortValue": 1795132800000,
-        "score": 7,
-        "context": "\"> Notice - List of Selected Candidates for the Walk-in-Interview to the post of Radiotherapy Technician on contractual basis under DAE Cancer Wing (Radiotherapy Services Phase-II) Civil Hospital, Shillong Date: 20 Nov 2026 Date: 20 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 19th November, 2026 <span class=\"views-label views-label-field-d"
+        "context": "List of qualified candidates for a personal interview (Round 1) for the post of Regional Coordinator (Garo Region) List of qualified candidates for a personal interview for the post of ICU Technician Notification for Stray Round 2 Counselling for 1st Year BAMS Course to IA Ayurvedic Medical College, USTM for the AY 2026-27 | Short-listed Candidates <a href=\"news/2026-11-20"
       },
       {
         "department": "MPSC notice",
@@ -597,6 +586,30 @@
         "sortValue": 1794873600000,
         "score": 12,
         "context": "reby declared. The result of Personal Interview to the post of Librarian in the Directorate of Soil and Water Conservation Deptt [Dec 2025] conducted on the 18th November 2026 is hereby declared. The result of Personal Interview to the post of Wireman Instructor under the Directorate of Employment & Craftsmen Training, Department of Labour Employment and Skill Development [March 2026] conducted on the 17th November 2026 is hereby declared."
+      },
+      {
+        "department": "MPSC notice",
+        "sourceUrl": "https://mpsc.meghalaya.gov.in/index.htm",
+        "url": "https://mpsc.meghalaya.gov.in/results/Result20Nov2026a.pdf",
+        "title": "The result of Personal Interview to the post of Wireman Instructor under the Directorate of Employment & Craftsmen Training, Department of Labour Employment and Skill Development [March 2026] conducted on the 17th November 2026 is hereby declared.",
+        "category": "result",
+        "publishedAt": "2026-11-17T00:00:00.000Z",
+        "publishedLabel": "17 Nov 2026",
+        "sortValue": 1794873600000,
+        "score": 12,
+        "context": "The result of Personal Interview to the post of Publicity Assistant-cum-Khasi Translator under the Directorate of Sericulture & Weaving Department of Textiles [March 2026] conducted on the 18th November 2026 is hereby declared. The result of Screening Test to the post of Junior Engineer (Electrical) under P. W.D. (December 2021) is hereby declared. <img src=\"img/new.gif\" alt=\"New icon"
+      },
+      {
+        "department": "MPSC result",
+        "sourceUrl": "https://mpsc.meghalaya.gov.in/index.htm#parentHorizontalTab3",
+        "url": "https://mpsc.meghalaya.gov.in/results/Result20Nov2026b.pdf",
+        "title": "The result of Personal Interview to the post of Publicity Assistant-cum-Khasi Translator under the Directorate of Sericulture & Weaving Department of Textiles [March 2026] conducted on the 18th November 2026 is hereby declared.",
+        "category": "result",
+        "publishedAt": "2026-11-17T00:00:00.000Z",
+        "publishedLabel": "17 Nov 2026",
+        "sortValue": 1794873600000,
+        "score": 12,
+        "context": "reby declared. The result of Personal Interview to the post of Librarian in the Directorate of Soil and Water Conservation Deptt [Dec 2025] conducted on the 18th November 2026 is hereby declared. The result of Personal Interview to the post of Wireman Instructor under the Directorate of Employment & Craftsmen Training, Department of Labour Employment and Skill Development [March 2026] conducted on the 17th November 2026 is hereby declared."
       }
     ],
     "other_notice": [
@@ -646,7 +659,7 @@
         "publishedLabel": "27 Nov 2026",
         "sortValue": 1795737600000,
         "score": 7,
-        "context": "i-all\">NOTIFICATION: Shortlisted candidates for appearing the Written examination and Personal Interview - BFS FI (all regions) 03/12/2026 27/11/2026 NOTIFICATION: Final Result for the Post of State MIS Coordinator at State Mission Management Unit (SMMU)<"
+        "context": "-all\">NOTIFICATION: Shortlisted candidates for appearing the Written examination and Personal Interview - BFS FI (all regions) 03/12/2026 27/11/2026 NOTIFICATION: Final Result for the Post of State MIS Coordinator at State Mission Management Unit (SMMU)</"
       },
       {
         "department": "Health Dept",
@@ -658,7 +671,7 @@
         "publishedLabel": "20 Nov 2026",
         "sortValue": 1795132800000,
         "score": 12,
-        "context": "conpdf.gif\" alt=\"Pdf icon\" width=\"16\" height=\"16\" /> | Short-listed Candidates Notification - Document Verification for the Recruitment to the posts of Staff Nurse and Auxiliary Nurse Midwife (ANM) | | Marks Obtained for Staff Nurse | List of Candidates for Auxiliary Nurse Midwife (ANM) | <a href=\"news/2026-11-20-MARKS OBTAINED BY ALL CANDIDATES IN ORDER OF ROLL"
+        "context": "onpdf.gif\" alt=\"Pdf icon\" width=\"16\" height=\"16\" /> | Short-listed Candidates Notification - Document Verification for the Recruitment to the posts of Staff Nurse and Auxiliary Nurse Midwife (ANM) | | Marks Obtained for Staff Nurse | List of Candidates for Auxiliary Nurse Midwife (ANM) | <a href=\"news/2026-11-20-MARKS OBTAINED BY ALL CANDIDATES IN ORDER OF ROLL"
       },
       {
         "department": "Health Dept",
@@ -670,7 +683,7 @@
         "publishedLabel": "20 Nov 2026",
         "sortValue": 1795132800000,
         "score": 12,
-        "context": "=\"16\" height=\"16\" /> Notification - Document Verification for the Recruitment to the posts of Staff Nurse and Auxiliary Nurse Midwife (ANM) | List of Candidates for Staff Nurse | | List of Candidates for Auxiliary Nurse Midwife (ANM) | Marks Obtained for Auxiliary Nurse Midwife (ANM) <a href=\"news/2026-11-20-HSM-EST-GZT- Appt-DAE-6"
+        "context": "\"16\" height=\"16\" /> Notification - Document Verification for the Recruitment to the posts of Staff Nurse and Auxiliary Nurse Midwife (ANM) | List of Candidates for Staff Nurse | | List of Candidates for Auxiliary Nurse Midwife (ANM) | Marks Obtained for Auxiliary Nurse Midwife (ANM) <a href=\"news/2026-11-20-HSM-EST-GZT- Appt-DAE-"
       },
       {
         "department": "Health Dept",
@@ -682,19 +695,7 @@
         "publishedLabel": "20 Nov 2026",
         "sortValue": 1795132800000,
         "score": 12,
-        "context": "t=\"16\" /> List of qualified candidates for a personal interview for the post of ICU Technician Further Shortlisting For Document Verification- Staff Nurse | Short-listed Candidates Notification - Document Verification for the Recruitment to the posts of Staff Nurse and Auxiliary Nurse Midwife (ANM) | <a href=\"news/2026-11-20-LIST FOR DOCUMENT VERIFICATION"
-      },
-      {
-        "department": "Health Dept",
-        "sourceUrl": "https://meghealth.gov.in/index.html",
-        "url": "https://meghealth.gov.in/news/2026-11-24-Short%20Listed%20Candidates.pdf",
-        "title": "Short-listed Candidates",
-        "category": "other_notice",
-        "publishedAt": "2026-11-20T00:00:00.000Z",
-        "publishedLabel": "20 Nov 2026",
-        "sortValue": 1795132800000,
-        "score": 12,
-        "context": "urther Shortlisting For Document Verification- Staff Nurse.pdf\" target=\"_blank\">Further Shortlisting For Document Verification- Staff Nurse Notification for Stray Round 2 Counselling for 1st Year BAMS Course to IA Ayurvedic Medical College, USTM for the AY 2026-27 | Notification - Document Verification for the Recruitment to the posts of Staff Nurse and Auxiliary Nurse Midwife (ANM) | List of Candidates for Staff Nurse | <a href=\"news/2026-11-20"
+        "context": "16\" /> List of qualified candidates for a personal interview for the post of ICU Technician Further Shortlisting For Document Verification- Staff Nurse | Short-listed Candidates Notification - Document Verification for the Recruitment to the posts of Staff Nurse and Auxiliary Nurse Midwife (ANM) | <a href=\"news/2026-11-20-LIST FOR DOCUMENT VERIFICATION"
       },
       {
         "department": "NEIGRIHMS",
@@ -718,7 +719,7 @@
         "publishedLabel": "16 Nov 2026",
         "sortValue": 1794787200000,
         "score": 12,
-        "context": "\" target=\"_blank\">Marks Obtained for Auxiliary Nurse Midwife (ANM) Notice - Selected List for the Walk-in-Interview to the post of Radiotherapy Technician on contractual basis under DAE Cancer Wing (Radiotherapy Services Phase-II) Civil Hospital, Shillong Advertisement for Admission to 1st year BAMS Course to IA Ayurvedic Medical College (IAMC), USTM, Meghalaya for A.Y 2026-27 | Online Application <a href=\"news/2026-11-16-DHSMER-189-SMC-HR-IV-291-2026-8073Advertisement pdf.pd"
+        "context": "target=\"_blank\">Marks Obtained for Auxiliary Nurse Midwife (ANM) Notice - Selected List for the Walk-in-Interview to the post of Radiotherapy Technician on contractual basis under DAE Cancer Wing (Radiotherapy Services Phase-II) Civil Hospital, Shillong Advertisement for Admission to 1st year BAMS Course to IA Ayurvedic Medical College (IAMC), USTM, Meghalaya for A.Y 2026-27 | Online Application <a href=\"news/2026-11-16-DHSMER-189-SMC-HR-IV-291-2026-8073Advertisement pdf."
       },
       {
         "department": "NEIGRIHMS Result",
@@ -742,7 +743,7 @@
         "publishedLabel": "10 Nov 2026",
         "sortValue": 1794268800000,
         "score": 12,
-        "context": "ternational Medical College for the Academic Year 2026-27 | Office Order | Provisional Seat Allotment Letter Notification - Answer Keys for the written examination to the post of Staff Nurse and Auxiliary Nurse Midwife (ANM) | Answer Key (Staff Nurse) - | <a href=\"news/2026-11-10-ANSWER KEYS-ANM.pdf\" target="
+        "context": "ernational Medical College for the Academic Year 2026-27 | Office Order | Provisional Seat Allotment Letter Notification - Answer Keys for the written examination to the post of Staff Nurse and Auxiliary Nurse Midwife (ANM) | Answer Key (Staff Nurse) - | <a href=\"news/2026-11-10-ANSWER KEYS-ANM.pdf\" target"
       },
       {
         "department": "MSRLS",
@@ -754,7 +755,7 @@
         "publishedLabel": "10 Nov 2026",
         "sortValue": 1794268800000,
         "score": 7,
-        "context": "sp; 11/11/2026 10/11/2026 NOTIFICATION: Personal Interview for absorption of staff to the post of Accounts Officer at SMMU <span class=\"date-"
+        "context": "Advertisement for various posts 11/11/2026 10/11/2026 NOTIFICATION: Personal Interview for absorption of staff to the post of Accounts Officer at SMMU <span class=\"date-d"
       },
       {
         "department": "NEIGRIHMS",
@@ -778,7 +779,7 @@
         "publishedLabel": "06 Nov 2026",
         "sortValue": 1793923200000,
         "score": 12,
-        "context": "- Answer Keys for the written examination to the post of Staff Nurse and Auxiliary Nurse Midwife (ANM) | Answer Key (Staff Nurse) - | Answer Key (ANM) Advertisement for the posts of Radiotheraphy Technicians on contractual basis for Shillong Medical College | Apply Here <a href=\"news/2026-11-06-HSM-EST-GZT-Appt-DAE-61-2026-41872-Advertisement - Medi"
+        "context": "Answer Keys for the written examination to the post of Staff Nurse and Auxiliary Nurse Midwife (ANM) | Answer Key (Staff Nurse) - | Answer Key (ANM) Advertisement for the posts of Radiotheraphy Technicians on contractual basis for Shillong Medical College | Apply Here <a href=\"news/2026-11-06-HSM-EST-GZT-Appt-DAE-61-2026-41872-Advertisement - Me"
       },
       {
         "department": "North Garo Hills",
@@ -887,11 +888,59 @@
         "sortValue": 1785196800000,
         "score": 40,
         "context": "Modification of Department Notification No EDN.79/2025/22 dated 27th July 2026 (28.07.2026) (PDF, opens in a new window) (200kb)"
+      },
+      {
+        "department": "Education Dept",
+        "sourceUrl": "https://megeducation.gov.in/edu_dept/pages/notification.html",
+        "url": "https://megeducation.gov.in/edu_dept/notices_and_circulars/2026/orders%20of%20the%20the%20governor%20EDN.%2022.pdf",
+        "title": "No. EDN.178/2023/Part/107 Dated 27-07-2026",
+        "category": "other_notice",
+        "publishedAt": "2026-07-27T00:00:00.000Z",
+        "publishedLabel": "27 Jul 2026",
+        "sortValue": 1785110400000,
+        "score": 40,
+        "context": "Notification regarding the School Management Committees (SMCs) of Grant-in-Aid Schools(27.07.2026) (PDF, opens in a new window) (200kb)"
       }
     ]
   },
   "displayGrouped": {
     "recruitment": [
+      {
+        "department": "Meghalaya Govt",
+        "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
+        "url": "https://www.meghalaya.gov.in/recruitment/content/52492",
+        "title": "Advertisement-I: Recruitment of Microbiologist on Contractual Basis at 100 Bedded District MCH Hospital, Jowai, West Jaintia Hills, Meghalaya",
+        "category": "recruitment",
+        "publishedAt": "2026-12-07T00:00:00.000Z",
+        "publishedLabel": "07 Dec 2026",
+        "sortValue": 1796601600000,
+        "score": 7,
+        "context": "Office Wise Search Date: 07 Dec 2026 Advertisement-II: Recruitment of MHO, Staff Nurse and ANM on Contractual Basis under 100 Bedded District MCH Hospital, Jowai, West Jaintia Hills, Meghalaya <div class=\"views-field views-field"
+      },
+      {
+        "department": "Meghalaya Govt",
+        "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
+        "url": "https://www.meghalaya.gov.in/recruitment/content/52493",
+        "title": "Advertisement-II: Recruitment of MHO, Staff Nurse and ANM on Contractual Basis under 100 Bedded District MCH Hospital, Jowai, West Jaintia Hills, Meghalaya",
+        "category": "recruitment",
+        "publishedAt": "2026-12-07T00:00:00.000Z",
+        "publishedLabel": "07 Dec 2026",
+        "sortValue": 1796601600000,
+        "score": 7,
+        "context": "ss=\"views-field views-field-title\"> Advertisement-I: Recruitment of Microbiologist on Contractual Basis at 100 Bedded District MCH Hospital, Jowai, West Jaintia Hills, Meghalaya Date: 07 Dec 2026 Date: 07 Dec 2026 Recruitment Notice for Staff Nurse - Zonal Skill Lab on contractual basis under NHM, West Jaintia Hills, Meghalaya <span class=\"views-lab"
+      },
+      {
+        "department": "Meghalaya Govt",
+        "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
+        "url": "https://www.meghalaya.gov.in/recruitment/content/52491",
+        "title": "Recruitment Notice for Staff Nurse - Zonal Skill Lab on contractual basis under NHM, West Jaintia Hills, Meghalaya",
+        "category": "recruitment",
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "publishedLabel": "03 Dec 2026",
+        "sortValue": 1796256000000,
+        "score": 7,
+        "context": "d views-field-title\"> Advertisement-II: Recruitment of MHO, Staff Nurse and ANM on Contractual Basis under 100 Bedded District MCH Hospital, Jowai, West Jaintia Hills, Meghalaya Date: 07 Dec 2026 Date: 03 Dec 2026 Corrigendum to the Grade IV Recruitment: MATI to Announce Revised Online Application Schedule Shortly <span class=\"views-label views-labe"
+      },
       {
         "department": "NEIGRIHMS Result",
         "sourceUrl": "https://neigrihms.gov.in/adsresults.html",
@@ -962,7 +1011,7 @@
         "publishedLabel": "01 Dec 2026",
         "sortValue": 1796083200000,
         "score": 7,
-        "context": "Office Wise Search Date: 01 Dec 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 1st December, 2026 <span class=\"views-label views-label-field-da"
+        "context": "li> Recruitment Notice for Staff Nurse - Zonal Skill Lab on contractual basis under NHM, West Jaintia Hills, Meghalaya Date: 03 Dec 2026 Date: 01 Dec 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 1st December, 2026 <span class=\"views-label views-label-field-da"
       },
       {
         "department": "MPSC",
@@ -975,18 +1024,6 @@
         "sortValue": 1795651200000,
         "score": 40,
         "context": "On behalf of the Government of Meghalaya, Applications are invited on (Online-mode) from citizens of India as per the terms and conditions of this Advertisement for recruitment to the post(s) mentioned below :- Stenographer Grade III under Heads of Department and Stenographer Grade III in Meghalaya Secretariat 26-11-2026 Online Application Application date over"
-      },
-      {
-        "department": "Meghalaya Govt",
-        "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52393",
-        "title": "Advertisement for Grade IV Posts (Peon, Cleaner, Sweeper & Chowkidar) at Meghalaya Administrative Training Institute (MATI), Mawdiangdiang, Shillong",
-        "category": "recruitment",
-        "publishedAt": "2026-11-24T00:00:00.000Z",
-        "publishedLabel": "24 Nov 2026",
-        "sortValue": 1795478400000,
-        "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 25th November, 2026 Date: 25 Nov 2026 Date: 24 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 21st November, 2026 <span class=\"views-label views-label-field-d"
       }
     ],
     "result": [
@@ -1000,7 +1037,7 @@
         "publishedLabel": "07 Dec 2026",
         "sortValue": 1796601600000,
         "score": 7,
-        "context": "nt 07/12/2026 NOTIFIC"
+        "context": "for the Post Project Executive Non-Farm Livelihoods Promotion (PE-NFLP) for both Khasi Hills and Garo Hills Region 08/12/2026 07/12/2026 NOTIFICA"
       },
       {
         "department": "MSRLS",
@@ -1012,7 +1049,7 @@
         "publishedLabel": "03 Dec 2026",
         "sortValue": 1796256000000,
         "score": 7,
-        "context": "or the Post Project Executive Non-Farm Livelihoods Promotion (PE-NFLP) for both Khasi Hills and Garo Hills Region. 07/12/2026 03/12/2026 NOTIFICATION: Final"
+        "context": "for the Post Project Executive Non-Farm Livelihoods Promotion (PE-NFLP) for both Khasi Hills and Garo Hills Region. 07/12/2026 03/12/2026 NOTIFICATION: Final"
       },
       {
         "department": "Meghalaya Govt",
@@ -1024,7 +1061,7 @@
         "publishedLabel": "01 Dec 2026",
         "sortValue": 1796083200000,
         "score": 7,
-        "context": "ist\"> Corrigendum to the Grade IV Recruitment: MATI to Announce Revised Online Application Schedule Shortly Date: 01 Dec 2026 Date: 01 Dec 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 30th November, 2026 <span class=\"views-label views-label-field-d"
+        "context": "span> Corrigendum to the Grade IV Recruitment: MATI to Announce Revised Online Application Schedule Shortly Date: 01 Dec 2026 Date: 01 Dec 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 30th November, 2026 <span class=\"views-label views-label-field-d"
       },
       {
         "department": "Meghalaya Govt",
@@ -1072,7 +1109,19 @@
         "publishedLabel": "27 Nov 2026",
         "sortValue": 1795737600000,
         "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 27th November, 2026 Date: 27 Nov 2026 Date: 27 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 26th November, 2026 <span class=\"views-label views-label-field-d"
+        "context": "ews-field views-field-title\"> Notice - List of Selected Candidates for the posts of Medical Physicist cum Radiation Safety Officer, Medical Physicist and Radiotherapy Technician Date: 27 Nov 2026 Date: 27 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 26th November, 2026 <span class=\"views-label views-label-field-d"
+      },
+      {
+        "department": "Meghalaya Govt",
+        "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
+        "url": "https://www.meghalaya.gov.in/recruitment/content/52496",
+        "title": "Notice - List of Selected Candidates for the posts of Medical Physicist cum Radiation Safety Officer, Medical Physicist and Radiotherapy Technician",
+        "category": "result",
+        "publishedAt": "2026-11-27T00:00:00.000Z",
+        "publishedLabel": "27 Nov 2026",
+        "sortValue": 1795737600000,
+        "score": 7,
+        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 27th November, 2026 Date: 27 Nov 2026 Date: 27 Nov 2026 Declaration of the Results for the post of Staff Nurse on contractual basis in West Jaintia Hills District, Jowai <span class=\"views-labe"
       },
       {
         "department": "Meghalaya Govt",
@@ -1084,7 +1133,7 @@
         "publishedLabel": "27 Nov 2026",
         "sortValue": 1795737600000,
         "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 28th November, 2026 Date: 28 Nov 2026 Date: 27 Nov 2026 Declaration of the Results for the post of Staff Nurse on contractual basis in West Jaintia Hills District, Jowai <span class=\"views-labe"
+        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 28th November, 2026 Date: 28 Nov 2026 Date: 27 Nov 2026 Notice - List of Selected Candidates for the posts of Medical Physicist cum Radiation Safety Officer, Medical Physicist and Radiotherapy Technician <div class=\"views-field views-field-field-d"
       },
       {
         "department": "Meghalaya Govt",
@@ -1111,7 +1160,20 @@
         "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 26th November, 2026 Date: 26 Nov 2026 Date: 25 Nov 2026 Advertisement for Grade IV Posts (Peon, Cleaner, Sweeper & Chowkidar) at Meghalaya Administrative Training Institute (MATI), Mawdiangdiang, Shillong <div class=\"views-field views-field-fi"
       }
     ],
-    "admit_card": []
+    "admit_card": [
+      {
+        "department": "MSRLS",
+        "sourceUrl": "https://msrls.nic.in/recruitments",
+        "url": "https://msrls.nic.in/admit-card-written-examination-post-project-executive-non-farm-livelihoods-promotion-pe-nflp-both",
+        "title": "Admit Card for the written examination for the Post Project Executive Non-Farm Livelihoods Promotion (PE-NFLP) for both Khasi Hills and Garo Hills Region",
+        "category": "admit_card",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "publishedLabel": "08 Dec 2026",
+        "sortValue": 1796688000000,
+        "score": 7,
+        "context": "nt 08/12/2026 NOTIFICAT"
+      }
+    ]
   },
   "latestPosts": [
     {
