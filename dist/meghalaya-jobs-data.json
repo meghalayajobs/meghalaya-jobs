@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T21:35:47.726Z",
-  "generatedAtLabel": "12 December 2026 at 03:05 am",
+  "generatedAt": "2026-12-12T11:37:55.852Z",
+  "generatedAtLabel": "12 December 2026 at 05:07 pm",
   "siteName": "Meghalaya Jobs 2026",
   "latestJobsUrl": "https://www.meghalayajobs.in",
   "publicBaseUrl": "https://meghalayajobs.github.io/meghalaya-jobs",
@@ -13,7 +13,7 @@
   "latestPostCount": 18,
   "displayCounts": {
     "recruitment": 21,
-    "result": 9,
+    "result": 5,
     "admit_card": 1
   },
   "sourceCount": 22,
@@ -683,7 +683,7 @@
         "publishedLabel": "01 Dec 2026",
         "sortValue": 1796083200000,
         "score": 7,
-        "context": "What's New Advertisement for 3rd Stray Round Counselling for Admission to 1st year BAMS Course to IA Ayurvedic Medical College (IAMC), USTM, Meghalaya for A.Y 2026-27 y Advertisement for Admission for 1st Year MBBS Course to the PA Sangma International Medical College & Hospital, Baridua, 9th Mile, Ri-Bhoi, Meghalaya | Apply here <a href=\"tenders/2026-12-01-Request for"
+        "context": "tabindex=\"0\">What's New Advertisement for 3rd Stray Round Counselling for Admission to 1st year BAMS Course to IA Ayurvedic Medical College (IAMC), USTM, Meghalaya for A.Y 2026-27 | Apply here y Advertisement for Admission for 1st Year MBBS Course to the PA Sangma International Medical College & Hospital, Baridua, 9th Mile, Ri-Bhoi, Meghalaya | Apply here <a href=\"tenders/2026-12-01-Request for"
       },
       {
         "department": "MSRLS",
@@ -1218,54 +1218,6 @@
         "sortValue": 1795824000000,
         "score": 7,
         "context": "ec 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 30th November, 2026 Date: 30 Nov 2026 Date: 28 Nov 2026 Declaration of the Results for the post of Staff Nurse on contractual basis in West Jaintia Hills District, Jowai <span class=\"views-labe"
-      },
-      {
-        "department": "North Garo Hills",
-        "sourceUrl": "https://northgarohills.gov.in/notice_category/announcements/",
-        "url": "https://cdn.s3waas.gov.in/s32a084e55c87b1ebcdaad1f62fdbbac8e/uploads/2026/12/17964643905139.pdf",
-        "title": "RESULT: Result of the Personal Interview for the post of Data Entry Operator (VB-G/RAM-G) vide advertisement dated 21st April 2026",
-        "category": "result",
-        "publishedAt": "2026-11-27T00:00:00.000Z",
-        "publishedLabel": "27 Nov 2026",
-        "sortValue": 1795737600000,
-        "score": 40,
-        "context": "RESULT: Result of the Personal Interview for the post of Data Entry Operator (VB-G/RAM-G) vide advertisement dated 21st April 2026 27/11/2026 31/12/2026 View (434 KB)"
-      },
-      {
-        "department": "Meghalaya Govt",
-        "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52409",
-        "title": "Declaration of the Results for the post of Staff Nurse on contractual basis in West Jaintia Hills District, Jowai",
-        "category": "result",
-        "publishedAt": "2026-11-27T00:00:00.000Z",
-        "publishedLabel": "27 Nov 2026",
-        "sortValue": 1795737600000,
-        "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 28th November, 2026 Date: 28 Nov 2026 Date: 27 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 27th November, 2026 <span class=\"views-label views-label-field-d"
-      },
-      {
-        "department": "Meghalaya Govt",
-        "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52496",
-        "title": "Notice - List of Selected Candidates for the posts of Medical Physicist cum Radiation Safety Officer, Medical Physicist and Radiotherapy Technician",
-        "category": "result",
-        "publishedAt": "2026-11-27T00:00:00.000Z",
-        "publishedLabel": "27 Nov 2026",
-        "sortValue": 1795737600000,
-        "score": 7,
-        "context": "ov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 27th November, 2026 Date: 27 Nov 2026 Date: 27 Nov 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 26th November, 2026 <span class=\"views-label views-label-field-d"
-      },
-      {
-        "department": "Meghalaya Govt",
-        "sourceUrl": "https://www.meghalaya.gov.in/recruitment",
-        "url": "https://www.meghalaya.gov.in/recruitment/content/52421",
-        "title": "Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 27th November, 2026",
-        "category": "result",
-        "publishedAt": "2026-11-27T00:00:00.000Z",
-        "publishedLabel": "27 Nov 2026",
-        "sortValue": 1795737600000,
-        "score": 7,
-        "context": "/li> Declaration of the Results for the post of Staff Nurse on contractual basis in West Jaintia Hills District, Jowai Date: 27 Nov 2026 Date: 27 Nov 2026 Notice - List of Selected Candidates for the posts of Medical Physicist cum Radiation Safety Officer, Medical Physicist and Radiotherapy Technician <div class=\"views-field views-field-field-d"
       }
     ],
     "admit_card": [
