@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T06:02:36.169Z",
-  "generatedAtLabel": "18 December 2026 at 11:32 am",
+  "generatedAt": "2026-12-18T13:30:53.883Z",
+  "generatedAtLabel": "18 December 2026 at 07:00 pm",
   "siteName": "Meghalaya Jobs 2026",
   "latestJobsUrl": "https://www.meghalayajobs.in",
   "publicBaseUrl": "https://meghalayajobs.github.io/meghalaya-jobs",
@@ -12,7 +12,7 @@
   },
   "latestPostCount": 18,
   "displayCounts": {
-    "recruitment": 16,
+    "recruitment": 15,
     "result": 3,
     "admit_card": 1
   },
@@ -54,18 +54,6 @@
         "sortValue": 1796947200000,
         "score": 40,
         "context": "Consequent upon receipt of request for extension of the last date for receiving applications vide L.No.SYA.25/2014/Pt/252 dtd 11th December, 2026 from the Under Secretary to the Govt. of Meghalaya, Sports & Youth Affairs, Meghalaya for the post of Junior Athletic Coach and Junior Archery Coach under the Directorate of Sports & Youth Affairs appearing at Post Code 03 & 04 of Advertisement. No 01/2026-2027 dtd 12th November 2026, the last date for receiving of applications for the above mentioned posts has been extended to 26.12.2026. 11-12-2026 Online Application Application date over"
-      },
-      {
-        "department": "South Garo Hills",
-        "sourceUrl": "https://southgarohills.gov.in/notice_category/recruitment/",
-        "url": "https://cdn.s3waas.gov.in/s3a67f096809415ca1c9f112d96d27689b/uploads/2026/12/17969759437982.pdf",
-        "title": "Notice: List of Applicants applied for the post of District Program Assistant (DPA) and Block Program Assistant (BPA) SBM-G, South Garo Hills",
-        "category": "recruitment",
-        "publishedAt": "2026-12-11T00:00:00.000Z",
-        "publishedLabel": "11 Dec 2026",
-        "sortValue": 1796947200000,
-        "score": 40,
-        "context": "11/12/2026 17/12/2026 View (380 KB)"
       },
       {
         "department": "DHET",
@@ -306,6 +294,18 @@
         "sortValue": 1795651200000,
         "score": 40,
         "context": "On behalf of the Government of Meghalaya, Applications are invited on (Online-mode) from citizens of India as per the terms and conditions of this Advertisement for recruitment to the post(s) mentioned below :- Stenographer Grade III under Heads of Department and Stenographer Grade III in Meghalaya Secretariat 26-11-2026 Online Application Application date over"
+      },
+      {
+        "department": "NEIGRIHMS",
+        "sourceUrl": "https://neigrihms.gov.in/adsnotification.html",
+        "url": "https://neigrihms.gov.in/Latest%20News/estt-1/2026/Advertisement%20for%20Dental%20Consultant%20.pdf",
+        "title": "Advertisement for engagement of 1 (one) Dental Consultant Specialist on contract basis",
+        "category": "recruitment",
+        "publishedAt": "2026-11-17T00:00:00.000Z",
+        "publishedLabel": "17 Nov 2026",
+        "sortValue": 1794873600000,
+        "score": 40,
+        "context": "17-11-2026"
       }
     ],
     "admit_card": [
@@ -940,18 +940,6 @@
         "sortValue": 1796947200000,
         "score": 40,
         "context": "Consequent upon receipt of request for extension of the last date for receiving applications vide L.No.SYA.25/2014/Pt/252 dtd 11th December, 2026 from the Under Secretary to the Govt. of Meghalaya, Sports & Youth Affairs, Meghalaya for the post of Junior Athletic Coach and Junior Archery Coach under the Directorate of Sports & Youth Affairs appearing at Post Code 03 & 04 of Advertisement. No 01/2026-2027 dtd 12th November 2026, the last date for receiving of applications for the above mentioned posts has been extended to 26.12.2026. 11-12-2026 Online Application Application date over"
-      },
-      {
-        "department": "South Garo Hills",
-        "sourceUrl": "https://southgarohills.gov.in/notice_category/recruitment/",
-        "url": "https://cdn.s3waas.gov.in/s3a67f096809415ca1c9f112d96d27689b/uploads/2026/12/17969759437982.pdf",
-        "title": "Notice: List of Applicants applied for the post of District Program Assistant (DPA) and Block Program Assistant (BPA) SBM-G, South Garo Hills",
-        "category": "recruitment",
-        "publishedAt": "2026-12-11T00:00:00.000Z",
-        "publishedLabel": "11 Dec 2026",
-        "sortValue": 1796947200000,
-        "score": 40,
-        "context": "11/12/2026 17/12/2026 View (380 KB)"
       },
       {
         "department": "DHET",
