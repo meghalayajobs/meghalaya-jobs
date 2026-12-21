@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T08:07:31.426Z",
-  "generatedAtLabel": "21 December 2026 at 01:37 pm",
+  "generatedAt": "2026-12-21T18:25:50.853Z",
+  "generatedAtLabel": "21 December 2026 at 11:55 pm",
   "siteName": "Meghalaya Jobs 2026",
   "latestJobsUrl": "https://www.meghalayajobs.in",
   "publicBaseUrl": "https://meghalayajobs.github.io/meghalaya-jobs",
@@ -12,13 +12,25 @@
   },
   "latestPostCount": 18,
   "displayCounts": {
-    "recruitment": 9,
-    "result": 3,
+    "recruitment": 10,
+    "result": 4,
     "admit_card": 1
   },
   "sourceCount": 22,
   "grouped": {
     "recruitment": [
+      {
+        "department": "Health Dept",
+        "sourceUrl": "https://meghealth.gov.in/index.html",
+        "url": "https://meghealth.gov.in/news/2026-12-16-HSM-NS-Contractual-10-26-50620-ADVERTISEMENT%20CONTRACTUAL%20STAFF%20NURSE.pdf",
+        "title": "Advertisement - Online applications are invited for the posts of Staff Nurse on Contractual Basis under the Directorate of Health Services (MI), Shillon",
+        "category": "recruitment",
+        "publishedAt": "2026-12-17T00:00:00.000Z",
+        "publishedLabel": "17 Dec 2026",
+        "sortValue": 1797465600000,
+        "score": 12,
+        "context": "e\"> What's New Notice - List of successful candidate for the post of ICU Technician under MMDSL | Apply here Result of the Stray Round-2 Counselling for Admission to the 1st Year MBBS Course at PA Sangma International Medical College for the AY 2026-27 - Management Quota | <a href=\"news/2026-12-17-OFFICE ORDER-MBBS-PIMC.p"
+      },
       {
         "department": "Health Dept",
         "sourceUrl": "https://meghealth.gov.in/index.html",
@@ -29,7 +41,7 @@
         "publishedLabel": "17 Dec 2026",
         "sortValue": 1797465600000,
         "score": 12,
-        "context": "What's New Advertisement - Online applications are invited for the posts of Staff Nurse on Contractual Basis under the Directorate of Health Services (MI), Shillon | Apply here <a href=\"news/2026-12-17-Result.pdf\" target=\"_blank\""
+        "context": "What's New Advertisement - Online applications are invited for the posts of Staff Nurse on Contractual Basis under the Directorate of Health Services (MI), Shillon | Apply here <a href=\"news/2026-12-17-Result of the"
       },
       {
         "department": "Health Dept",
@@ -41,7 +53,7 @@
         "publishedLabel": "15 Dec 2026",
         "sortValue": 1797292800000,
         "score": 10,
-        "context": "a href=\"news/2026-12-15-DHSMER-215-USTM-BAMS-2026-8765-Notification.pdf\" target=\"_blank\">Notification - Regarding date & venue for the Stray Round 3 of Counselling for 1st BAMS Couse to IA Ayurvedic Medical College, USTM for the AY 2026-27 | List of Short-listed Candidates Advertisement for 3rd Stray Round Counselling for Admission to 1st year BAMS Course to IA Ayurvedic Medical College (IAMC), USTM, Meghalaya for A.Y 2026-27 | Apply here NEW WEBSITE:"
+        "context": "href=\"news/2026-12-15-DHSMER-215-USTM-BAMS-2026-8765-Notification.pdf\" target=\"_blank\">Notification - Regarding date & venue for the Stray Round 3 of Counselling for 1st BAMS Couse to IA Ayurvedic Medical College, USTM for the AY 2026-27 | List of Short-listed Candidates Advertisement for 3rd Stray Round Counselling for Admission to 1st year BAMS Course to IA Ayurvedic Medical College (IAMC), USTM, Meghalaya for A.Y 2026-27 | Apply here NEW WEBSITE"
       },
       {
         "department": "MPSC",
@@ -294,18 +306,6 @@
         "sortValue": 1795651200000,
         "score": 40,
         "context": "On behalf of the Government of Meghalaya, Applications are invited on (Online-mode) from citizens of India as per the terms and conditions of this Advertisement for recruitment to the post(s) mentioned below :- Stenographer Grade III under Heads of Department and Stenographer Grade III in Meghalaya Secretariat 26-11-2026 Online Application Application date over"
-      },
-      {
-        "department": "NEIGRIHMS",
-        "sourceUrl": "https://neigrihms.gov.in/adsnotification.html",
-        "url": "https://neigrihms.gov.in/Latest%20News/estt-1/2026/Advertisement%20for%20Dental%20Consultant%20.pdf",
-        "title": "Advertisement for engagement of 1 (one) Dental Consultant Specialist on contract basis",
-        "category": "recruitment",
-        "publishedAt": "2026-11-17T00:00:00.000Z",
-        "publishedLabel": "17 Nov 2026",
-        "sortValue": 1794873600000,
-        "score": 40,
-        "context": "17-11-2026"
       }
     ],
     "admit_card": [
@@ -319,10 +319,22 @@
         "publishedLabel": "08 Dec 2026",
         "sortValue": 1796688000000,
         "score": 7,
-        "context": "nt 08/12/2026 NOTIFICATION: Shortlisted candidates for appearing the written examination for the"
+        "context": "esult for the Post of Accounts Officer and Block Functional Specialist -Social Insclusion & Social Development 21/12/2026 08/12/2026 NOTIFICATION: Shortlisted candidates for appearing the written examination for the P"
       }
     ],
     "result": [
+      {
+        "department": "MSRLS",
+        "sourceUrl": "https://msrls.nic.in/recruitments",
+        "url": "https://msrls.nic.in/notification-final-result-post-accounts-officer-and-block-functional-specialist-social-insclusion",
+        "title": "NOTIFICATION: Final Result for the Post of Accounts Officer and Block Functional Specialist -Social Insclusion & Social Development",
+        "category": "result",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "publishedLabel": "21 Dec 2026",
+        "sortValue": 1797811200000,
+        "score": 7,
+        "context": "nt 21/12/2026 Admit Car"
+      },
       {
         "department": "NEIGRIHMS",
         "sourceUrl": "https://neigrihms.gov.in/adsnotification.html",
@@ -357,7 +369,7 @@
         "publishedLabel": "07 Dec 2026",
         "sortValue": 1796601600000,
         "score": 7,
-        "context": "Admit Card for the written Examination and Personal Interview for the Post Project Executive Non-Farm Livelihoods Promotion (PE-NFLP) and BFS-FI for both Khasi Hills and Garo Hills Region 08/12/2026 07/12/2026 NOTIFICATION: Shortlisted candidates for appearing the Written examination and Per"
+        "context": ">Admit Card for the written Examination and Personal Interview for the Post Project Executive Non-Farm Livelihoods Promotion (PE-NFLP) and BFS-FI for both Khasi Hills and Garo Hills Region 08/12/2026 07/12/2026 NOTIFICATION: Shortlisted candidates for appearing the Written examination and Pe"
       },
       {
         "department": "MSRLS",
@@ -369,7 +381,7 @@
         "publishedLabel": "03 Dec 2026",
         "sortValue": 1796256000000,
         "score": 7,
-        "context": "OTIFICATION: Shortlisted candidates for appearing the written examination for the Post Project Executive Non-Farm Livelihoods Promotion (PE-NFLP) for both Khasi Hills and Garo Hills Region. 07/12/2026 03/12/2026 NOTIFICATION: Final Result for the Post of State MIS Coordinator at State Mission Management"
+        "context": "TIFICATION: Shortlisted candidates for appearing the written examination for the Post Project Executive Non-Farm Livelihoods Promotion (PE-NFLP) for both Khasi Hills and Garo Hills Region. 07/12/2026 03/12/2026 NOTIFICATION: Final Result for the Post of State MIS Coordinator at State Mission Management U"
       },
       {
         "department": "Meghalaya Govt",
@@ -489,7 +501,7 @@
         "publishedLabel": "20 Nov 2026",
         "sortValue": 1795132800000,
         "score": 12,
-        "context": "List of qualified candidates for a personal interview (Round 1) for the post of Regional Coordinator (Garo Region) List of qualified candidates for a personal interview for the post of ICU Technician Notification for Stray Round 2 Counselling for 1st Year BAMS Course to IA Ayurvedic Medical College, USTM for the AY 2026-27 | Short-listed Candidates <a href=\"news/2026-11-20-N"
+        "context": "List of qualified candidates for a personal interview (Round 1) for the post of Regional Coordinator (Garo Region) List of qualified candidates for a personal interview for the post of ICU Technician Notification for Stray Round 2 Counselling for 1st Year BAMS Course to IA Ayurvedic Medical College, USTM for the AY 2026-27 | Short-listed Candidates <a href=\"news/2026-11-20"
       },
       {
         "department": "MPSC notice",
@@ -598,21 +610,21 @@
         "sortValue": 1794873600000,
         "score": 12,
         "context": "reby declared. The result of Personal Interview to the post of Librarian in the Directorate of Soil and Water Conservation Deptt [Dec 2025] conducted on the 18th November 2026 is hereby declared. The result of Personal Interview to the post of Wireman Instructor under the Directorate of Employment & Craftsmen Training, Department of Labour Employment and Skill Development [March 2026] conducted on the 17th November 2026 is hereby declared."
-      },
-      {
-        "department": "MPSC notice",
-        "sourceUrl": "https://mpsc.meghalaya.gov.in/index.htm",
-        "url": "https://mpsc.meghalaya.gov.in/results/Result20Nov2026a.pdf",
-        "title": "The result of Personal Interview to the post of Wireman Instructor under the Directorate of Employment & Craftsmen Training, Department of Labour Employment and Skill Development [March 2026] conducted on the 17th November 2026 is hereby declared.",
-        "category": "result",
-        "publishedAt": "2026-11-17T00:00:00.000Z",
-        "publishedLabel": "17 Nov 2026",
-        "sortValue": 1794873600000,
-        "score": 12,
-        "context": "The result of Personal Interview to the post of Publicity Assistant-cum-Khasi Translator under the Directorate of Sericulture & Weaving Department of Textiles [March 2026] conducted on the 18th November 2026 is hereby declared. The result of Screening Test to the post of Junior Engineer (Electrical) under P. W.D. (December 2021) is hereby declared. <img src=\"img/new.gif\" alt=\"New icon"
       }
     ],
     "other_notice": [
+      {
+        "department": "Health Dept",
+        "sourceUrl": "https://meghealth.gov.in/index.html",
+        "url": "https://meghealth.gov.in/news/2026-12-17-OFFICE%20ORDER-MBBS-PIMC.pdf",
+        "title": "Office Order",
+        "category": "other_notice",
+        "publishedAt": "2026-12-17T00:00:00.000Z",
+        "publishedLabel": "17 Dec 2026",
+        "sortValue": 1797465600000,
+        "score": 11,
+        "context": "gif\" alt=\"Pdf icon\" width=\"16\" height=\"16\" /> | Apply here Result of the Stray Round-2 Counselling for Admission to the 1st Year MBBS Course at PA Sangma International Medical College for the AY 2026-27 - Management Quota | | Provisional Seat Allotment Letter Result of the Stray Round-3 Counselling for Admission to the 1st Year BAMS Course at IAMC, USTM for the AY 2026-27 - Management Quota | <a href=\"news/2026-12-17-Office Order.pdf"
+      },
       {
         "department": "Health Dept",
         "sourceUrl": "https://meghealth.gov.in/index.html",
@@ -623,7 +635,7 @@
         "publishedLabel": "11 Dec 2026",
         "sortValue": 1796947200000,
         "score": 12,
-        "context": "for the posts of Regional Coordinator (Garo Region) under MMDSL Notification - Regarding date & venue for the Stray Round 3 of Counselling for 1st BAMS Couse to IA Ayurvedic Medical College, USTM for the AY 2026-27 | List of eligible candidates for Second Stray Vacancy Round Counselling for Admission to 1st year MBBS course to P.A. Sangma International Medical College for A.Y. 2026-27 <a href=\"news/2026-12-11-DHSMER-215-USTM-BAMS-2026-9"
+        "context": "or the posts of Regional Coordinator (Garo Region) under MMDSL Notification - Regarding date & venue for the Stray Round 3 of Counselling for 1st BAMS Couse to IA Ayurvedic Medical College, USTM for the AY 2026-27 | List of eligible candidates for Second Stray Vacancy Round Counselling for Admission to 1st year MBBS course to P.A. Sangma International Medical College for A.Y. 2026-27 <a href=\"news/2026-12-11-DHSMER-215-USTM-BAMS-2026"
       },
       {
         "department": "NEIGRIHMS",
@@ -659,7 +671,7 @@
         "publishedLabel": "09 Dec 2026",
         "sortValue": 1796774400000,
         "score": 7,
-        "context": "\"> 09/12/2026 Admit Card for the written Examination and Personal Interview for the Post Project Executive No"
+        "context": "ION: Final Result for the Post of Accounts Officer and Block Functional Specialist -Social Insclusion & Social Development 21/12/2026 09/12/2026 Admit Card for the written Examination and Personal Interview for the Post Project Executive Non"
       },
       {
         "department": "NEIGRIHMS Result",
@@ -707,7 +719,7 @@
         "publishedLabel": "01 Dec 2026",
         "sortValue": 1796083200000,
         "score": 7,
-        "context": "Advertisement for 3rd Stray Round Counselling for Admission to 1st year BAMS Course to IA Ayurvedic Medical College (IAMC), USTM, Meghalaya for A.Y 2026-27 | Apply here Advertisement for Admission for 1st Year MBBS Course to the PA Sangma International Medical College & Hospital, Baridua, 9th Mile, Ri-Bhoi, Meghalaya | Apply here <a href=\"tenders/2026-12-01-Request for Pr"
+        "context": "mg src=\"img/iconpdf.gif\" alt=\"Pdf icon\" width=\"16\" height=\"16\" /> Advertisement for 3rd Stray Round Counselling for Admission to 1st year BAMS Course to IA Ayurvedic Medical College (IAMC), USTM, Meghalaya for A.Y 2026-27 | Apply here Advertisement for Admission for 1st Year MBBS Course to the PA Sangma International Medical College & Hospital, Baridua, 9th Mile, Ri-Bhoi, Meghalaya | Apply here <a href=\"tenders/2026-12-01-Request for"
       },
       {
         "department": "MSRLS",
@@ -719,7 +731,7 @@
         "publishedLabel": "27 Nov 2026",
         "sortValue": 1795737600000,
         "score": 7,
-        "context": "sted-candidates-appearing-written-examination-and-personal-interview-bfs-fi-all\">NOTIFICATION: Shortlisted candidates for appearing the Written examination and Personal Interview - BFS FI (all regions) 03/12/2026 27/11/2026 <div class=\"newit"
+        "context": "sp; 03/12/2026 27/11/2026 NOTIFICATION: Final Result for the Post of State MIS Coordinator at State Mission Management Unit (SMMU) </div"
       },
       {
         "department": "Health Dept",
@@ -731,31 +743,7 @@
         "publishedLabel": "20 Nov 2026",
         "sortValue": 1795132800000,
         "score": 12,
-        "context": "conpdf.gif\" alt=\"Pdf icon\" width=\"16\" height=\"16\" /> | Short-listed Candidates Notification - Document Verification for the Recruitment to the posts of Staff Nurse and Auxiliary Nurse Midwife (ANM) | | Marks Obtained for Staff Nurse | List of Candidates for Auxiliary Nurse Midwife (ANM) | <a href=\"news/2026-11-20-MARKS OBTAINED BY ALL CANDIDATES IN ORDER OF ROLL"
-      },
-      {
-        "department": "Health Dept",
-        "sourceUrl": "https://meghealth.gov.in/index.html",
-        "url": "https://meghealth.gov.in/news/2026-11-20-MARKS%20OBTAINED%20BY%20ALL%20CANDIDATES%20IN%20ORDER%20OF%20ROLL%20NUMBER-%20STAFF%20NURSE.pdf",
-        "title": "Marks Obtained for Staff Nurse",
-        "category": "other_notice",
-        "publishedAt": "2026-11-20T00:00:00.000Z",
-        "publishedLabel": "20 Nov 2026",
-        "sortValue": 1795132800000,
-        "score": 12,
-        "context": "=\"16\" height=\"16\" /> Notification - Document Verification for the Recruitment to the posts of Staff Nurse and Auxiliary Nurse Midwife (ANM) | List of Candidates for Staff Nurse | | List of Candidates for Auxiliary Nurse Midwife (ANM) | Marks Obtained for Auxiliary Nurse Midwife (ANM) <a href=\"news/2026-11-20-HSM-EST-GZT- Appt-DAE-6"
-      },
-      {
-        "department": "Health Dept",
-        "sourceUrl": "https://meghealth.gov.in/index.html",
-        "url": "https://meghealth.gov.in/news/2026-11-24-DHSMER-125-USTM-BAMS-2026-8291-Notification.pdf",
-        "title": "Notification for Stray Round 2 Counselling for 1st Year BAMS Course to IA Ayurvedic Medical College, USTM for the AY 2026-27",
-        "category": "other_notice",
-        "publishedAt": "2026-11-20T00:00:00.000Z",
-        "publishedLabel": "20 Nov 2026",
-        "sortValue": 1795132800000,
-        "score": 12,
-        "context": "t=\"16\" /> List of qualified candidates for a personal interview for the post of ICU Technician Further Shortlisting For Document Verification- Staff Nurse | Short-listed Candidates Notification - Document Verification for the Recruitment to the posts of Staff Nurse and Auxiliary Nurse Midwife (ANM) | <a href=\"news/2026-11-20-LIST FOR DOCUMENT VERIFICATION"
+        "context": "onpdf.gif\" alt=\"Pdf icon\" width=\"16\" height=\"16\" /> | Short-listed Candidates Notification - Document Verification for the Recruitment to the posts of Staff Nurse and Auxiliary Nurse Midwife (ANM) | | Marks Obtained for Staff Nurse | List of Candidates for Auxiliary Nurse Midwife (ANM) | <a href=\"news/2026-11-20-MARKS OBTAINED BY ALL CANDIDATES IN ORDER OF ROLL"
       },
       {
         "department": "NEIGRIHMS",
@@ -780,18 +768,6 @@
         "sortValue": 1794268800000,
         "score": 40,
         "context": "10.11.2026"
-      },
-      {
-        "department": "MSRLS",
-        "sourceUrl": "https://msrls.nic.in/recruitments",
-        "url": "https://msrls.nic.in/notice-award-contracts-7th-msaf-2026",
-        "title": "Notice - Award of Contracts - 7th MSAF 2026",
-        "category": "other_notice",
-        "publishedAt": "2026-11-10T00:00:00.000Z",
-        "publishedLabel": "10 Nov 2026",
-        "sortValue": 1794268800000,
-        "score": 7,
-        "context": "Advertisement for various posts 11/11/2026 10/11/2026 NOTIFICATION: Personal Interview for absorption of staff to the post of Accounts Officer at SMMU <span class=\"date-"
       },
       {
         "department": "Education Dept",
@@ -900,11 +876,47 @@
         "sortValue": 1785196800000,
         "score": 40,
         "context": "Modification of Department Notification No EDN.79/2025/22 dated 27th July 2026 (28.07.2026) (PDF, opens in a new window) (200kb)"
+      },
+      {
+        "department": "Education Dept",
+        "sourceUrl": "https://megeducation.gov.in/edu_dept/pages/notification.html",
+        "url": "https://megeducation.gov.in/edu_dept/notices_and_circulars/2026/orders%20of%20the%20the%20governor%20EDN.%2022.pdf",
+        "title": "No. EDN.178/2023/Part/107 Dated 27-07-2026",
+        "category": "other_notice",
+        "publishedAt": "2026-07-27T00:00:00.000Z",
+        "publishedLabel": "27 Jul 2026",
+        "sortValue": 1785110400000,
+        "score": 40,
+        "context": "Notification regarding the School Management Committees (SMCs) of Grant-in-Aid Schools(27.07.2026) (PDF, opens in a new window) (200kb)"
+      },
+      {
+        "department": "Education Dept",
+        "sourceUrl": "https://megeducation.gov.in/edu_dept/pages/notification.html",
+        "url": "https://megeducation.gov.in/edu_dept/notices_and_circulars/2026/MTTA.pdf",
+        "title": "No. EDN.209/2025/12 Dated 21-07-2026",
+        "category": "other_notice",
+        "publishedAt": "2026-07-21T00:00:00.000Z",
+        "publishedLabel": "21 Jul 2026",
+        "sortValue": 1784592000000,
+        "score": 40,
+        "context": "Notification regarding placement of Officers / Staffs for Meghalaya Teacher Training Academy (MTTA) (21.07.2026) (PDF, opens in a new window) (200kb)"
       }
     ]
   },
   "displayGrouped": {
     "recruitment": [
+      {
+        "department": "Health Dept",
+        "sourceUrl": "https://meghealth.gov.in/index.html",
+        "url": "https://meghealth.gov.in/news/2026-12-16-HSM-NS-Contractual-10-26-50620-ADVERTISEMENT%20CONTRACTUAL%20STAFF%20NURSE.pdf",
+        "title": "Advertisement - Online applications are invited for the posts of Staff Nurse on Contractual Basis under the Directorate of Health Services (MI), Shillon",
+        "category": "recruitment",
+        "publishedAt": "2026-12-17T00:00:00.000Z",
+        "publishedLabel": "17 Dec 2026",
+        "sortValue": 1797465600000,
+        "score": 12,
+        "context": "e\"> What's New Notice - List of successful candidate for the post of ICU Technician under MMDSL | Apply here Result of the Stray Round-2 Counselling for Admission to the 1st Year MBBS Course at PA Sangma International Medical College for the AY 2026-27 - Management Quota | <a href=\"news/2026-12-17-OFFICE ORDER-MBBS-PIMC.p"
+      },
       {
         "department": "Health Dept",
         "sourceUrl": "https://meghealth.gov.in/index.html",
@@ -915,7 +927,7 @@
         "publishedLabel": "17 Dec 2026",
         "sortValue": 1797465600000,
         "score": 12,
-        "context": "What's New Advertisement - Online applications are invited for the posts of Staff Nurse on Contractual Basis under the Directorate of Health Services (MI), Shillon | Apply here <a href=\"news/2026-12-17-Result.pdf\" target=\"_blank\""
+        "context": "What's New Advertisement - Online applications are invited for the posts of Staff Nurse on Contractual Basis under the Directorate of Health Services (MI), Shillon | Apply here <a href=\"news/2026-12-17-Result of the"
       },
       {
         "department": "Health Dept",
@@ -927,7 +939,7 @@
         "publishedLabel": "15 Dec 2026",
         "sortValue": 1797292800000,
         "score": 10,
-        "context": "a href=\"news/2026-12-15-DHSMER-215-USTM-BAMS-2026-8765-Notification.pdf\" target=\"_blank\">Notification - Regarding date & venue for the Stray Round 3 of Counselling for 1st BAMS Couse to IA Ayurvedic Medical College, USTM for the AY 2026-27 | List of Short-listed Candidates Advertisement for 3rd Stray Round Counselling for Admission to 1st year BAMS Course to IA Ayurvedic Medical College (IAMC), USTM, Meghalaya for A.Y 2026-27 | Apply here NEW WEBSITE:"
+        "context": "href=\"news/2026-12-15-DHSMER-215-USTM-BAMS-2026-8765-Notification.pdf\" target=\"_blank\">Notification - Regarding date & venue for the Stray Round 3 of Counselling for 1st BAMS Couse to IA Ayurvedic Medical College, USTM for the AY 2026-27 | List of Short-listed Candidates Advertisement for 3rd Stray Round Counselling for Admission to 1st year BAMS Course to IA Ayurvedic Medical College (IAMC), USTM, Meghalaya for A.Y 2026-27 | Apply here NEW WEBSITE"
       },
       {
         "department": "MPSC",
@@ -1016,6 +1028,18 @@
     ],
     "result": [
       {
+        "department": "MSRLS",
+        "sourceUrl": "https://msrls.nic.in/recruitments",
+        "url": "https://msrls.nic.in/notification-final-result-post-accounts-officer-and-block-functional-specialist-social-insclusion",
+        "title": "NOTIFICATION: Final Result for the Post of Accounts Officer and Block Functional Specialist -Social Insclusion & Social Development",
+        "category": "result",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "publishedLabel": "21 Dec 2026",
+        "sortValue": 1797811200000,
+        "score": 7,
+        "context": "nt 21/12/2026 Admit Car"
+      },
+      {
         "department": "NEIGRIHMS",
         "sourceUrl": "https://neigrihms.gov.in/adsnotification.html",
         "url": "https://neigrihms.gov.in/Latest%20News/estt-2/2026/Result%20to%20the%20post%20of%20Junior%20Resident%20Doctor%20(One%20year%20tenure)%20in%20the%20Interview%20held%20on%209th%20December%202026.pdf",
@@ -1049,7 +1073,7 @@
         "publishedLabel": "07 Dec 2026",
         "sortValue": 1796601600000,
         "score": 7,
-        "context": "Admit Card for the written Examination and Personal Interview for the Post Project Executive Non-Farm Livelihoods Promotion (PE-NFLP) and BFS-FI for both Khasi Hills and Garo Hills Region 08/12/2026 07/12/2026 NOTIFICATION: Shortlisted candidates for appearing the Written examination and Per"
+        "context": ">Admit Card for the written Examination and Personal Interview for the Post Project Executive Non-Farm Livelihoods Promotion (PE-NFLP) and BFS-FI for both Khasi Hills and Garo Hills Region 08/12/2026 07/12/2026 NOTIFICATION: Shortlisted candidates for appearing the Written examination and Pe"
       }
     ],
     "admit_card": [
@@ -1063,7 +1087,7 @@
         "publishedLabel": "08 Dec 2026",
         "sortValue": 1796688000000,
         "score": 7,
-        "context": "nt 08/12/2026 NOTIFICATION: Shortlisted candidates for appearing the written examination for the"
+        "context": "esult for the Post of Accounts Officer and Block Functional Specialist -Social Insclusion & Social Development 21/12/2026 08/12/2026 NOTIFICATION: Shortlisted candidates for appearing the written examination for the P"
       }
     ]
   },
