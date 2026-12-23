@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T08:03:42.500Z",
-  "generatedAtLabel": "23 December 2026 at 01:33 pm",
+  "generatedAt": "2026-12-23T16:08:01.085Z",
+  "generatedAtLabel": "23 December 2026 at 09:38 pm",
   "siteName": "Meghalaya Jobs 2026",
   "latestJobsUrl": "https://www.meghalayajobs.in",
   "publicBaseUrl": "https://meghalayajobs.github.io/meghalaya-jobs",
@@ -13,7 +13,7 @@
   "latestPostCount": 18,
   "displayCounts": {
     "recruitment": 8,
-    "result": 3,
+    "result": 6,
     "admit_card": 0
   },
   "sourceCount": 22,
@@ -35,7 +35,7 @@
         "department": "Health Dept",
         "sourceUrl": "https://meghealth.gov.in/index.html",
         "url": "https://meghealth.gov.in/news/2026-12-16-HSM-NS-Contractual-10-26-50620-ADVERTISEMENT%20CONTRACTUAL%20STAFF%20NURSE.pdf",
-        "title": "Advertisement - Online applications are invited for the posts of Staff Nurse on Contractual Basis under the Directorate of Health Services (MI), Shillon",
+        "title": "Advertisement - Online applications are invited for the posts of Staff Nurse on Contractual Basis under the Directorate of Health Services (MI), Shillong",
         "category": "recruitment",
         "publishedAt": "2026-12-17T00:00:00.000Z",
         "publishedLabel": "17 Dec 2026",
@@ -53,7 +53,7 @@
         "publishedLabel": "17 Dec 2026",
         "sortValue": 1797465600000,
         "score": 12,
-        "context": "What's New Notice Inviting Tender for Providing Manpower Services of Different Categories to Shillong Medical College on Outsourcing Basis Advertisement - Online applications are invited for the posts of Staff Nurse on Contractual Basis under the Directorate of Health Services (MI), Shillon | Apply here <a href=\"news/2026-12-17-Result of the"
+        "context": "sts of Staff Nurse on Contractual Basis under the Directorate of Health Services (MI), Shillong regarding number of posts Notice Inviting Tender for Providing Manpower Services of Different Categories to Shillong Medical College on Outsourcing Basis Advertisement - Online applications are invited for the posts of Staff Nurse on Contractual Basis under the Directorate of Health Services (MI), Shillong | Apply here <a href=\"news/2026-12-17-Result of th"
       },
       {
         "department": "Health Dept",
@@ -89,7 +89,7 @@
         "publishedLabel": "10 Dec 2026",
         "sortValue": 1796860800000,
         "score": 12,
-        "context": "Advertisements (169) Advertisement dated 10th December 2026 for recruitment to the posts of Assistant Professor/Lecturer in Khasi and Garo in Government Colleges in Meghalaya <span class=\"badge-new"
+        "context": "THE RESULT OF THE INTERVIEW FOR THE POSTS OF LECTURER IN ELECTRICAL ENGINEERING, SHILLONG POLYTECHNIC CONDUCTED ON THE 15TH AND 16TH DECEMBER 2026 New (PDF, 575 KB) (opens in a new window) Advertisement dated 10th December 2026 for recruitment to the posts of Assistant Professor/Lecturer in Khasi and Garo in Government Colleges in Meghalaya <span class=\"badge-new"
       },
       {
         "department": "MPSC",
@@ -336,6 +336,42 @@
         "context": "nt 21/12/2026 Admit Car"
       },
       {
+        "department": "DHET",
+        "sourceUrl": "https://megeducation.gov.in/dhte/pages/dhte_notice_board.html",
+        "url": "https://megeducation.gov.in/dhte/notices_and_circulars/2026/Result%20of%20the%20interview%20to%20the%20posts%20of%20Lecturer%20in%20Electrical%20Engineering,%20Shillong%20Polytechnic.pdf",
+        "title": "THE RESULT OF THE INTERVIEW FOR THE POSTS OF LECTURER IN ELECTRICAL ENGINEERING, SHILLONG POLYTECHNIC CONDUCTED ON THE 15TH AND 16TH DECEMBER 2026 New (Advertisements · PDF, 575 KB) (opens in a new window)",
+        "category": "result",
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "publishedLabel": "16 Dec 2026",
+        "sortValue": 1797379200000,
+        "score": 12,
+        "context": "count bg-secondary\">0 Latest notices Notice regarding the On-line application for recruitment to the posts of Assistant Professor/Lecturer in Khasi and Garo in Government Colleges in Meghalaya <spa"
+      },
+      {
+        "department": "MERB",
+        "sourceUrl": "https://megeducation.gov.in/edu_dept/pages/merb.html",
+        "url": "https://megeducation.gov.in/edu_dept/publications/2026/Result%20of%20the%20interview%20to%20the%20posts%20of%20Lecturer%20in%20Electrical%20Engineering,%20Shillong%20Polytechnic.pdf",
+        "title": "THE RESULT OF THE INTERVIEW FOR THE POSTS OF LECTURER IN ELECTRICAL ENGINEERING, SHILLONG POLYTECHNIC CONDUCTED ON THE 15TH AND 16TH DECEMBER 2026 New (Notices · PDF, 575 KB) (opens in a new window)",
+        "category": "result",
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "publishedLabel": "16 Dec 2026",
+        "sortValue": 1797379200000,
+        "score": 12,
+        "context": "ed-pill ms-1 notice-board-count bg-secondary\">31 Latest notices The result of the interview for the post of Assistant Professor Grade-II in Performing Arts in the Directorate of Dducational Research and Training (DERT)"
+      },
+      {
+        "department": "MERB",
+        "sourceUrl": "https://megeducation.gov.in/edu_dept/pages/merb.html",
+        "url": "https://megeducation.gov.in/edu_dept/publications/2026/Assistant%20Professor%20in%20pa.pdf",
+        "title": "The result of the interview for the post of Assistant Professor Grade-II in Performing Arts in the Directorate of Dducational Research and Training (DERT) and the District Institutes of Education and Training (DIETs) New (Notices · PDF, 111 KB) (opens in a new window)",
+        "category": "result",
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "publishedLabel": "16 Dec 2026",
+        "sortValue": 1797379200000,
+        "score": 10,
+        "context": "THE POSTS OF LECTURER IN ELECTRICAL ENGINEERING, SHILLONG POLYTECHNIC CONDUCTED ON THE 15TH AND 16TH DECEMBER 2026 New (Notices · PDF, 575 KB) (opens in a new window) The result of the interview for the post of Assistant Professor Grade-II in Environmental Education in the Directorate of Dducational Research and"
+      },
+      {
         "department": "NEIGRIHMS",
         "sourceUrl": "https://neigrihms.gov.in/adsnotification.html",
         "url": "https://neigrihms.gov.in/Latest%20News/estt-2/2026/Result%20to%20the%20post%20of%20Junior%20Resident%20Doctor%20(One%20year%20tenure)%20in%20the%20Interview%20held%20on%209th%20December%202026.pdf",
@@ -574,45 +610,21 @@
         "sortValue": 1794960000000,
         "score": 12,
         "context": "ight=\"12\"> The result of the Written Examination for the Half Yearly Department Examination for IAS Officers held from the 09th November,2026 to 12th November, 2026 is hereby declared. The result of Personal Interview to the post of Librarian in the Directorate of Soil and Water Conservation Deptt [Dec 2025] conducted on the 18th November 2026 is hereby declared. <a href=\"results/Result2"
-      },
-      {
-        "department": "MPSC result",
-        "sourceUrl": "https://mpsc.meghalaya.gov.in/index.htm#parentHorizontalTab3",
-        "url": "https://mpsc.meghalaya.gov.in/results/Result20Nov2026c.pdf",
-        "title": "The result of Personal Interview to the post of Librarian in the Directorate of Soil and Water Conservation Deptt [Dec 2025] conducted on the 18th November 2026 is hereby declared.",
-        "category": "result",
-        "publishedAt": "2026-11-18T00:00:00.000Z",
-        "publishedLabel": "18 Nov 2026",
-        "sortValue": 1794960000000,
-        "score": 12,
-        "context": "clared. The result of Personal Interview to the post of JUNIOR ENGINEER (ELECTRICAL) UNDER P.W.D (DEC 2021) conducted on the 19th November 2026 is hereby declared. The result of Personal Interview to the post of Publicity Assistant-cum-Khasi Translator under the Directorate of Sericulture & Weaving Department of Textiles [March 2026] conducted on the 18th November 2026 is hereby declared. <img src=\"img/new.gif\" alt=\"New icon\""
-      },
-      {
-        "department": "Meghalaya Police",
-        "sourceUrl": "https://megpolice.gov.in/recruitment",
-        "url": "https://megpolice.gov.in/recruitment-update-fourth-merit-list-candidates-shortlisted-appointment-post-un-armed-branch",
-        "title": "Recruitment Update: Fourth Merit List - Candidates shortlisted for appointment to the post of Un-Armed Branch Constable",
-        "category": "result",
-        "publishedAt": "2026-11-18T00:00:00.000Z",
-        "publishedLabel": "18 Nov 2026",
-        "sortValue": 1794960000000,
-        "score": 7,
-        "context": "2026-11-18 <a href=\"/rec"
-      },
-      {
-        "department": "MPSC notice",
-        "sourceUrl": "https://mpsc.meghalaya.gov.in/index.htm",
-        "url": "https://mpsc.meghalaya.gov.in/results/Result20Nov2026b.pdf",
-        "title": "The result of Personal Interview to the post of Publicity Assistant-cum-Khasi Translator under the Directorate of Sericulture & Weaving Department of Textiles [March 2026] conducted on the 18th November 2026 is hereby declared.",
-        "category": "result",
-        "publishedAt": "2026-11-17T00:00:00.000Z",
-        "publishedLabel": "17 Nov 2026",
-        "sortValue": 1794873600000,
-        "score": 12,
-        "context": "reby declared. The result of Personal Interview to the post of Librarian in the Directorate of Soil and Water Conservation Deptt [Dec 2025] conducted on the 18th November 2026 is hereby declared. The result of Personal Interview to the post of Wireman Instructor under the Directorate of Employment & Craftsmen Training, Department of Labour Employment and Skill Development [March 2026] conducted on the 17th November 2026 is hereby declared."
       }
     ],
     "other_notice": [
+      {
+        "department": "Health Dept",
+        "sourceUrl": "https://meghealth.gov.in/index.html",
+        "url": "https://meghealth.gov.in/tenders/2026-12-24-MHIS_VII_Insurance%20Contract_Volume%202.pdf",
+        "title": "Insurance Contract (MHIS 7)",
+        "category": "other_notice",
+        "publishedAt": "2026-12-24T00:00:00.000Z",
+        "publishedLabel": "24 Dec 2026",
+        "sortValue": 1798070400000,
+        "score": 12,
+        "context": "href=\"tenders/2026-12-24-MHIS_VII_RFP_Volume 1.pdf\" target=\"_blank\">Tender Documents (MHIS 7) | Schedule 3 HBP Part 1 (MHIS 7) | Schedule 3 HBP Part 2 (MHIS 7) | Tender Notice for Athlete Insurance Scheme for 39th National Games, 2027 | Tender Document (Athlete Insurance Scheme) | <a href=\"tenders/2026-12-24-Meghalaya_Athlete_Contract Document_Vol_II.pdf\" t"
+      },
       {
         "department": "Health Dept",
         "sourceUrl": "https://meghealth.gov.in/index.html",
@@ -732,18 +744,6 @@
         "sortValue": 1795737600000,
         "score": 7,
         "context": "sp; 03/12/2026 27/11/2026 NOTIFICATION: Final Result for the Post of State MIS Coordinator at State Mission Management Unit (SMMU) </div"
-      },
-      {
-        "department": "Health Dept",
-        "sourceUrl": "https://meghealth.gov.in/index.html",
-        "url": "https://meghealth.gov.in/news/2026-11-20-LIST%20FOR%20DOCUMENT%20VERIFICATION%20-%20STAFF%20NURSE.pdf",
-        "title": "List of Candidates for Staff Nurse",
-        "category": "other_notice",
-        "publishedAt": "2026-11-20T00:00:00.000Z",
-        "publishedLabel": "20 Nov 2026",
-        "sortValue": 1795132800000,
-        "score": 12,
-        "context": "onpdf.gif\" alt=\"Pdf icon\" width=\"16\" height=\"16\" /> | Short-listed Candidates Notification - Document Verification for the Recruitment to the posts of Staff Nurse and Auxiliary Nurse Midwife (ANM) | | Marks Obtained for Staff Nurse | List of Candidates for Auxiliary Nurse Midwife (ANM) | <a href=\"news/2026-11-20-MARKS OBTAINED BY ALL CANDIDATES IN ORDER OF ROLL"
       },
       {
         "department": "NEIGRIHMS",
@@ -921,7 +921,7 @@
         "department": "Health Dept",
         "sourceUrl": "https://meghealth.gov.in/index.html",
         "url": "https://meghealth.gov.in/news/2026-12-16-HSM-NS-Contractual-10-26-50620-ADVERTISEMENT%20CONTRACTUAL%20STAFF%20NURSE.pdf",
-        "title": "Advertisement - Online applications are invited for the posts of Staff Nurse on Contractual Basis under the Directorate of Health Services (MI), Shillon",
+        "title": "Advertisement - Online applications are invited for the posts of Staff Nurse on Contractual Basis under the Directorate of Health Services (MI), Shillong",
         "category": "recruitment",
         "publishedAt": "2026-12-17T00:00:00.000Z",
         "publishedLabel": "17 Dec 2026",
@@ -939,7 +939,7 @@
         "publishedLabel": "17 Dec 2026",
         "sortValue": 1797465600000,
         "score": 12,
-        "context": "What's New Notice Inviting Tender for Providing Manpower Services of Different Categories to Shillong Medical College on Outsourcing Basis Advertisement - Online applications are invited for the posts of Staff Nurse on Contractual Basis under the Directorate of Health Services (MI), Shillon | Apply here <a href=\"news/2026-12-17-Result of the"
+        "context": "sts of Staff Nurse on Contractual Basis under the Directorate of Health Services (MI), Shillong regarding number of posts Notice Inviting Tender for Providing Manpower Services of Different Categories to Shillong Medical College on Outsourcing Basis Advertisement - Online applications are invited for the posts of Staff Nurse on Contractual Basis under the Directorate of Health Services (MI), Shillong | Apply here <a href=\"news/2026-12-17-Result of th"
       },
       {
         "department": "Health Dept",
@@ -975,7 +975,7 @@
         "publishedLabel": "10 Dec 2026",
         "sortValue": 1796860800000,
         "score": 12,
-        "context": "Advertisements (169) Advertisement dated 10th December 2026 for recruitment to the posts of Assistant Professor/Lecturer in Khasi and Garo in Government Colleges in Meghalaya <span class=\"badge-new"
+        "context": "THE RESULT OF THE INTERVIEW FOR THE POSTS OF LECTURER IN ELECTRICAL ENGINEERING, SHILLONG POLYTECHNIC CONDUCTED ON THE 15TH AND 16TH DECEMBER 2026 New (PDF, 575 KB) (opens in a new window) Advertisement dated 10th December 2026 for recruitment to the posts of Assistant Professor/Lecturer in Khasi and Garo in Government Colleges in Meghalaya <span class=\"badge-new"
       },
       {
         "department": "MPSC",
@@ -1014,6 +1014,42 @@
         "sortValue": 1797811200000,
         "score": 7,
         "context": "nt 21/12/2026 Admit Car"
+      },
+      {
+        "department": "DHET",
+        "sourceUrl": "https://megeducation.gov.in/dhte/pages/dhte_notice_board.html",
+        "url": "https://megeducation.gov.in/dhte/notices_and_circulars/2026/Result%20of%20the%20interview%20to%20the%20posts%20of%20Lecturer%20in%20Electrical%20Engineering,%20Shillong%20Polytechnic.pdf",
+        "title": "THE RESULT OF THE INTERVIEW FOR THE POSTS OF LECTURER IN ELECTRICAL ENGINEERING, SHILLONG POLYTECHNIC CONDUCTED ON THE 15TH AND 16TH DECEMBER 2026 New (Advertisements · PDF, 575 KB) (opens in a new window)",
+        "category": "result",
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "publishedLabel": "16 Dec 2026",
+        "sortValue": 1797379200000,
+        "score": 12,
+        "context": "count bg-secondary\">0 Latest notices Notice regarding the On-line application for recruitment to the posts of Assistant Professor/Lecturer in Khasi and Garo in Government Colleges in Meghalaya <spa"
+      },
+      {
+        "department": "MERB",
+        "sourceUrl": "https://megeducation.gov.in/edu_dept/pages/merb.html",
+        "url": "https://megeducation.gov.in/edu_dept/publications/2026/Result%20of%20the%20interview%20to%20the%20posts%20of%20Lecturer%20in%20Electrical%20Engineering,%20Shillong%20Polytechnic.pdf",
+        "title": "THE RESULT OF THE INTERVIEW FOR THE POSTS OF LECTURER IN ELECTRICAL ENGINEERING, SHILLONG POLYTECHNIC CONDUCTED ON THE 15TH AND 16TH DECEMBER 2026 New (Notices · PDF, 575 KB) (opens in a new window)",
+        "category": "result",
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "publishedLabel": "16 Dec 2026",
+        "sortValue": 1797379200000,
+        "score": 12,
+        "context": "ed-pill ms-1 notice-board-count bg-secondary\">31 Latest notices The result of the interview for the post of Assistant Professor Grade-II in Performing Arts in the Directorate of Dducational Research and Training (DERT)"
+      },
+      {
+        "department": "MERB",
+        "sourceUrl": "https://megeducation.gov.in/edu_dept/pages/merb.html",
+        "url": "https://megeducation.gov.in/edu_dept/publications/2026/Assistant%20Professor%20in%20pa.pdf",
+        "title": "The result of the interview for the post of Assistant Professor Grade-II in Performing Arts in the Directorate of Dducational Research and Training (DERT) and the District Institutes of Education and Training (DIETs) New (Notices · PDF, 111 KB) (opens in a new window)",
+        "category": "result",
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "publishedLabel": "16 Dec 2026",
+        "sortValue": 1797379200000,
+        "score": 10,
+        "context": "THE POSTS OF LECTURER IN ELECTRICAL ENGINEERING, SHILLONG POLYTECHNIC CONDUCTED ON THE 15TH AND 16TH DECEMBER 2026 New (Notices · PDF, 575 KB) (opens in a new window) The result of the interview for the post of Assistant Professor Grade-II in Environmental Education in the Directorate of Dducational Research and"
       },
       {
         "department": "NEIGRIHMS",
