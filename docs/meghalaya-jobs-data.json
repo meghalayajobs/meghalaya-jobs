@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T01:53:10.163Z",
-  "generatedAtLabel": "23 December 2026 at 07:23 am",
+  "generatedAt": "2026-12-23T08:03:42.500Z",
+  "generatedAtLabel": "23 December 2026 at 01:33 pm",
   "siteName": "Meghalaya Jobs 2026",
   "latestJobsUrl": "https://www.meghalayajobs.in",
   "publicBaseUrl": "https://meghalayajobs.github.io/meghalaya-jobs",
@@ -12,13 +12,25 @@
   },
   "latestPostCount": 18,
   "displayCounts": {
-    "recruitment": 7,
+    "recruitment": 8,
     "result": 3,
     "admit_card": 0
   },
   "sourceCount": 22,
   "grouped": {
     "recruitment": [
+      {
+        "department": "South Garo Hills",
+        "sourceUrl": "https://southgarohills.gov.in/notice_category/recruitment/",
+        "url": "https://cdn.s3waas.gov.in/s3a67f096809415ca1c9f112d96d27689b/uploads/2026/12/17980117557927.pdf",
+        "title": "List of Candidates who have qualified in the written test for the post of District Program Assistant (DPA) and Block Program Assistant (BPA) SBM-G, South Garo Hills",
+        "category": "recruitment",
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "publishedLabel": "23 Dec 2026",
+        "sortValue": 1797984000000,
+        "score": 40,
+        "context": "23/12/2026 10/01/2027 View (2 MB)"
+      },
       {
         "department": "Health Dept",
         "sourceUrl": "https://meghealth.gov.in/index.html",
@@ -294,18 +306,6 @@
         "sortValue": 1796083200000,
         "score": 7,
         "context": "Dec 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 1st December, 2026 Date: 01 Dec 2026 Date: 01 Dec 2026 Prison Recruitment Board, Shillong, Meghalaya, PET result sheet - Dated, 30th November, 2026 <span class=\"views-label views-label-field-d"
-      },
-      {
-        "department": "MPSC",
-        "sourceUrl": "https://mpsc.meghalaya.gov.in/advertisements.html",
-        "url": "https://mpsc.meghalaya.gov.in/advt/Advt26Nov2026.pdf",
-        "title": "No.2/2026-2027",
-        "category": "recruitment",
-        "publishedAt": "2026-11-26T00:00:00.000Z",
-        "publishedLabel": "26 Nov 2026",
-        "sortValue": 1795651200000,
-        "score": 40,
-        "context": "On behalf of the Government of Meghalaya, Applications are invited on (Online-mode) from citizens of India as per the terms and conditions of this Advertisement for recruitment to the post(s) mentioned below :- Stenographer Grade III under Heads of Department and Stenographer Grade III in Meghalaya Secretariat 26-11-2026 Online Application Application date over"
       }
     ],
     "admit_card": [
@@ -905,6 +905,18 @@
   },
   "displayGrouped": {
     "recruitment": [
+      {
+        "department": "South Garo Hills",
+        "sourceUrl": "https://southgarohills.gov.in/notice_category/recruitment/",
+        "url": "https://cdn.s3waas.gov.in/s3a67f096809415ca1c9f112d96d27689b/uploads/2026/12/17980117557927.pdf",
+        "title": "List of Candidates who have qualified in the written test for the post of District Program Assistant (DPA) and Block Program Assistant (BPA) SBM-G, South Garo Hills",
+        "category": "recruitment",
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "publishedLabel": "23 Dec 2026",
+        "sortValue": 1797984000000,
+        "score": 40,
+        "context": "23/12/2026 10/01/2027 View (2 MB)"
+      },
       {
         "department": "Health Dept",
         "sourceUrl": "https://meghealth.gov.in/index.html",
