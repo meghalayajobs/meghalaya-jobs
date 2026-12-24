@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T21:43:22.407Z",
-  "generatedAtLabel": "24 December 2026 at 03:13 am",
+  "generatedAt": "2026-12-24T02:04:22.947Z",
+  "generatedAtLabel": "24 December 2026 at 07:34 am",
   "siteName": "Meghalaya Jobs 2026",
   "latestJobsUrl": "https://www.meghalayajobs.in",
   "publicBaseUrl": "https://meghalayajobs.github.io/meghalaya-jobs",
@@ -12,7 +12,7 @@
   },
   "latestPostCount": 18,
   "displayCounts": {
-    "recruitment": 8,
+    "recruitment": 6,
     "result": 6,
     "admit_card": 0
   },
@@ -976,30 +976,6 @@
         "sortValue": 1796860800000,
         "score": 12,
         "context": "THE RESULT OF THE INTERVIEW FOR THE POSTS OF LECTURER IN ELECTRICAL ENGINEERING, SHILLONG POLYTECHNIC CONDUCTED ON THE 15TH AND 16TH DECEMBER 2026 New (PDF, 575 KB) (opens in a new window) Advertisement dated 10th December 2026 for recruitment to the posts of Assistant Professor/Lecturer in Khasi and Garo in Government Colleges in Meghalaya <span class=\"badge-new"
-      },
-      {
-        "department": "MPSC",
-        "sourceUrl": "https://mpsc.meghalaya.gov.in/advertisements.html",
-        "url": "https://mpsc.meghalaya.gov.in/advt/Advt09Dec2026.pdf",
-        "title": "No.MPSC/ADVT/2026-2027/85",
-        "category": "recruitment",
-        "publishedAt": "2026-12-09T00:00:00.000Z",
-        "publishedLabel": "09 Dec 2026",
-        "sortValue": 1796774400000,
-        "score": 40,
-        "context": "Consequent upon receipt of request for the extension of the last date for receiving applications for the post of Assistant Research Officer in Finance (Economic Affairs) Department appearing at Post Code 02 of Advertisement. No. 01/2026-2027 dtd 12th November, 2026 vide L.No. FEA.34/90/190 dtd 04.12.2026 from the Secretary to the Govt. of Meghalaya, Finance (Economic Affairs) Department, the last date for receiving of applications for the above mentioned post has been extended to 12.01.2027. 09-12-2026 Online Application Application date over"
-      },
-      {
-        "department": "MPSC",
-        "sourceUrl": "https://mpsc.meghalaya.gov.in/advertisements.html",
-        "url": "https://mpsc.meghalaya.gov.in/notify/Notice09Dec2026b.pdf",
-        "title": "No.MPSC/D-30/2/2023-2024/23",
-        "category": "recruitment",
-        "publishedAt": "2026-12-09T00:00:00.000Z",
-        "publishedLabel": "09 Dec 2026",
-        "sortValue": 1796774400000,
-        "score": 40,
-        "context": "Consequent upon receipt of Letter No. PW/Admn/1/2023/151, Dated Shillong, the 7th December, 2026 from the Under Secretary to the Government of Meghalaya, Public Works (R&B) Department, Administration Branch and in continuation to Advt. No. 01/2026-2027, Dated Shillong the 12th November, 2026 for the post of Assistant Engineer (Mechanical) Gazetted Group-A under P.W.D. (R&B), Meghalaya appearing at post Code No. 01, Column No.4 - \"Educational Qualification\" of the above mentioned post, an Additional Eligibility Criteria to the post has been included and may be read as: 09-12-2026 - Application date over"
       }
     ],
     "result": [
@@ -1562,13 +1538,7 @@
   ],
   "latestPostsError": null,
   "latestPostsFeedUrl": "https://www.meghalayajobs.in/feeds/posts/default?alt=json&orderby=published&max-results=40",
-  "failedSources": [
-    {
-      "department": "MeGSRES",
-      "url": "https://megsres.nic.in/recruitment",
-      "reason": "This operation was aborted"
-    }
-  ],
+  "failedSources": [],
   "sources": [
     {
       "department": "MPSC",
