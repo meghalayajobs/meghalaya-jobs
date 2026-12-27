@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T17:11:45.788Z",
-  "generatedAtLabel": "27 December 2026 at 10:41 pm",
+  "generatedAt": "2026-12-27T21:42:38.764Z",
+  "generatedAtLabel": "28 December 2026 at 03:12 am",
   "siteName": "Meghalaya Jobs 2026",
   "latestJobsUrl": "https://www.meghalayajobs.in",
   "publicBaseUrl": "https://meghalayajobs.github.io/meghalaya-jobs",
@@ -1514,7 +1514,13 @@
   ],
   "latestPostsError": null,
   "latestPostsFeedUrl": "https://www.meghalayajobs.in/feeds/posts/default?alt=json&orderby=published&max-results=40",
-  "failedSources": [],
+  "failedSources": [
+    {
+      "department": "MeGSRES",
+      "url": "https://megsres.nic.in/recruitment",
+      "reason": "This operation was aborted"
+    }
+  ],
   "sources": [
     {
       "department": "MPSC",
